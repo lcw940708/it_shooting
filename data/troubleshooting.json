@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-11-28 14:52:39",
+    "updated": "2026-11-28 22:19:20",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1765011": {
+        "SU-1941837": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why doesn&#39;t the login screen show a created New-LocalUser or the Administrator account?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1765011/why-doesnt-the-login-screen-show-a-created-new-localuser-or-the-administrator-a"
+            "root_cause": "用戶回報終端技術障礙: How to sequence an array with Excel?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941837/how-to-sequence-an-array-with-excel"
         },
-        "SU-1941838": {
+        "SU-363018": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: For a Btrfs JBOD with a failed drive, how can I get files off the good drive?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941838/for-a-btrfs-jbod-with-a-failed-drive-how-can-i-get-files-off-the-good-drive"
+            "root_cause": "用戶回報終端技術障礙: How do I tell what version and edition of Windows is on the filesystem?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/363018/how-do-i-tell-what-version-and-edition-of-windows-is-on-the-filesystem"
         },
-        "SU-928778": {
+        "SU-1941885": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Trackpad scroll in Yosemite&#39;s terminal broken, now only showing command history",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/928778/trackpad-scroll-in-yosemites-terminal-broken-now-only-showing-command-history"
+            "root_cause": "用戶回報終端技術障礙: How to properly define the description of an add-on for Opera?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941885/how-to-properly-define-the-description-of-an-add-on-for-opera"
         },
-        "SU-742579": {
+        "SU-1941884": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How can I store text already typed in the command line for later use?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/742579/how-can-i-store-text-already-typed-in-the-command-line-for-later-use"
+            "root_cause": "用戶回報終端技術障礙: My desktop is louder than usual: how do I diagnose what&#39;s making the sound?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941884/my-desktop-is-louder-than-usual-how-do-i-diagnose-whats-making-the-sound"
         },
-        "SU-1941680": {
+        "SU-1941868": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How do I generate a sitemap.xml for a small static HTML website on Windows?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941680/how-do-i-generate-a-sitemap-xml-for-a-small-static-html-website-on-windows"
+            "root_cause": "用戶回報終端技術障礙: How do I &#39;size&#39; AIO/Watercooling for a specific processor",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941868/how-do-i-size-aio-watercooling-for-a-specific-processor"
         }
     }
 }
