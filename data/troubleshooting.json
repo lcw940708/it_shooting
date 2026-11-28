@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-11-28 05:49:21",
+    "updated": "2026-11-28 14:52:39",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1941868": {
+        "SU-1765011": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How do I &#39;size&#39; AIO/Watercooling for a specific processor",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941868/how-do-i-size-aio-watercooling-for-a-specific-processor"
+            "root_cause": "用戶回報終端技術障礙: Why doesn&#39;t the login screen show a created New-LocalUser or the Administrator account?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1765011/why-doesnt-the-login-screen-show-a-created-new-localuser-or-the-administrator-a"
+        },
+        "SU-1941838": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: For a Btrfs JBOD with a failed drive, how can I get files off the good drive?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941838/for-a-btrfs-jbod-with-a-failed-drive-how-can-i-get-files-off-the-good-drive"
+        },
+        "SU-928778": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: Trackpad scroll in Yosemite&#39;s terminal broken, now only showing command history",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/928778/trackpad-scroll-in-yosemites-terminal-broken-now-only-showing-command-history"
         },
         "SU-742579": {
             "category": "IT Helpdesk / Community Super User",
             "root_cause": "用戶回報終端技術障礙: How can I store text already typed in the command line for later use?",
             "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/742579/how-can-i-store-text-already-typed-in-the-command-line-for-later-use"
         },
-        "SU-1941869": {
+        "SU-1941680": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Can laptop fans with the same A-Power part number have different specifications?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941869/can-laptop-fans-with-the-same-a-power-part-number-have-different-specifications"
-        },
-        "SU-277600": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Do all hard drive docks have a limit of 2 TB?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/277600/do-all-hard-drive-docks-have-a-limit-of-2-tb"
-        },
-        "SU-1717197": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: HTTPSBOOT Failed to initialize network connection",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1717197/httpsboot-failed-to-initialize-network-connection"
+            "root_cause": "用戶回報終端技術障礙: How do I generate a sitemap.xml for a small static HTML website on Windows?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941680/how-do-i-generate-a-sitemap-xml-for-a-small-static-html-website-on-windows"
         }
     }
 }
