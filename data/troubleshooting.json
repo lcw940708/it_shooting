@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-11-29 04:57:27",
+    "updated": "2026-11-29 14:51:57",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1941892": {
+        "SU-1941889": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Apache can&#39;t follow symlink it has access to",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941892/apache-cant-follow-symlink-it-has-access-to"
+            "root_cause": "用戶回報終端技術障礙: Why does a VGA-to-HDMI adapter typically require external power while an HDMI-to-VGA adapter doesn&#39;t?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941889/why-does-a-vga-to-hdmi-adapter-typically-require-external-power-while-an-hdmi-to"
         },
-        "SU-601266": {
+        "SU-17652": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why is the specified port 3306 is already in use when installing MySQL 5.6?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/601266/why-is-the-specified-port-3306-is-already-in-use-when-installing-mysql-5-6"
+            "root_cause": "用戶回報終端技術障礙: Two iphones - One computer - One Apple account",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/17652/two-iphones-one-computer-one-apple-account"
         },
-        "SU-1941893": {
+        "SU-1941901": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Can I have different xscreensaver settings for different monitors?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941893/can-i-have-different-xscreensaver-settings-for-different-monitors"
+            "root_cause": "用戶回報終端技術障礙: Intermittent reboots on Windows Server 2022",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941901/intermittent-reboots-on-windows-server-2022"
         },
-        "SU-1544789": {
+        "SU-11601": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to scroll up in windows CMD window?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1544789/how-to-scroll-up-in-windows-cmd-window"
+            "root_cause": "用戶回報終端技術障礙: 720p signal from Mac Mini isn&#39;t centered on TV?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/11601/720p-signal-from-mac-mini-isnt-centered-on-tv"
         },
-        "SU-1322563": {
+        "SU-223843": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How do I pass the password to a net use command without being prompted?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1322563/how-do-i-pass-the-password-to-a-net-use-command-without-being-prompted"
+            "root_cause": "用戶回報終端技術障礙: Windows Explore alternative for Windows 7 (file browser like XP)",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/223843/windows-explore-alternative-for-windows-7-file-browser-like-xp"
         }
     }
 }
