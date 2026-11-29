@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-11-29 14:51:57",
+    "updated": "2026-11-29 22:24:41",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1941889": {
+        "SU-712730": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why does a VGA-to-HDMI adapter typically require external power while an HDMI-to-VGA adapter doesn&#39;t?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941889/why-does-a-vga-to-hdmi-adapter-typically-require-external-power-while-an-hdmi-to"
+            "root_cause": "用戶回報終端技術障礙: &quot;Caller rejected because extension not found&quot; in asterisk",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/712730/caller-rejected-because-extension-not-found-in-asterisk"
         },
-        "SU-17652": {
+        "SU-1821955": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Two iphones - One computer - One Apple account",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/17652/two-iphones-one-computer-one-apple-account"
+            "root_cause": "用戶回報終端技術障礙: How do I customize the appearance of Chrome 120",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1821955/how-do-i-customize-the-appearance-of-chrome-120"
         },
-        "SU-1941901": {
+        "SU-1941907": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Intermittent reboots on Windows Server 2022",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941901/intermittent-reboots-on-windows-server-2022"
+            "root_cause": "用戶回報終端技術障礙: Google Drive for desktop macOS: 0 bytes offline, 61.7 GB cache, downloads continued after unpinning",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941907/google-drive-for-desktop-macos-0-bytes-offline-61-7-gb-cache-downloads-contin"
         },
-        "SU-11601": {
+        "SU-1539765": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: 720p signal from Mac Mini isn&#39;t centered on TV?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/11601/720p-signal-from-mac-mini-isnt-centered-on-tv"
+            "root_cause": "用戶回報終端技術障礙: How to remove &quot;Share with Skype&quot; from the Windows Explorer context menu",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1539765/how-to-remove-share-with-skype-from-the-windows-explorer-context-menu"
         },
-        "SU-223843": {
+        "SU-1616866": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Windows Explore alternative for Windows 7 (file browser like XP)",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/223843/windows-explore-alternative-for-windows-7-file-browser-like-xp"
+            "root_cause": "用戶回報終端技術障礙: How to use Flash player after 12 January 2021?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1616866/how-to-use-flash-player-after-12-january-2021"
         }
     }
 }
