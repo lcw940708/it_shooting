@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-11-28 22:19:20",
+    "updated": "2026-11-29 04:57:27",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1941837": {
+        "SU-1941892": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to sequence an array with Excel?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941837/how-to-sequence-an-array-with-excel"
+            "root_cause": "用戶回報終端技術障礙: Apache can&#39;t follow symlink it has access to",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941892/apache-cant-follow-symlink-it-has-access-to"
         },
-        "SU-363018": {
+        "SU-601266": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How do I tell what version and edition of Windows is on the filesystem?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/363018/how-do-i-tell-what-version-and-edition-of-windows-is-on-the-filesystem"
+            "root_cause": "用戶回報終端技術障礙: Why is the specified port 3306 is already in use when installing MySQL 5.6?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/601266/why-is-the-specified-port-3306-is-already-in-use-when-installing-mysql-5-6"
         },
-        "SU-1941885": {
+        "SU-1941893": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to properly define the description of an add-on for Opera?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941885/how-to-properly-define-the-description-of-an-add-on-for-opera"
+            "root_cause": "用戶回報終端技術障礙: Can I have different xscreensaver settings for different monitors?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941893/can-i-have-different-xscreensaver-settings-for-different-monitors"
         },
-        "SU-1941884": {
+        "SU-1544789": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: My desktop is louder than usual: how do I diagnose what&#39;s making the sound?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941884/my-desktop-is-louder-than-usual-how-do-i-diagnose-whats-making-the-sound"
+            "root_cause": "用戶回報終端技術障礙: How to scroll up in windows CMD window?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1544789/how-to-scroll-up-in-windows-cmd-window"
         },
-        "SU-1941868": {
+        "SU-1322563": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How do I &#39;size&#39; AIO/Watercooling for a specific processor",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941868/how-do-i-size-aio-watercooling-for-a-specific-processor"
+            "root_cause": "用戶回報終端技術障礙: How do I pass the password to a net use command without being prompted?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1322563/how-do-i-pass-the-password-to-a-net-use-command-without-being-prompted"
         }
     }
 }
