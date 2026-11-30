@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-11-30 05:35:51",
+    "updated": "2026-11-30 17:59:23",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1941911": {
+        "SU-271034": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How can I resume all my GitHub Copilot desktop sessions at once that failed to due some network issue?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941911/how-can-i-resume-all-my-github-copilot-desktop-sessions-at-once-that-failed-to-d"
+            "root_cause": "用戶回報終端技術障礙: How can I get a list of Samba users?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/271034/how-can-i-get-a-list-of-samba-users"
         },
-        "SU-1941892": {
+        "SU-1941925": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why won’t Apache follow a symlink it has access to?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941892/why-won-t-apache-follow-a-symlink-it-has-access-to"
+            "root_cause": "用戶回報終端技術障礙: How to fix Intel B580 won&#39;t output BIOS but only prints Windows Login Screen?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941925/how-to-fix-intel-b580-wont-output-bios-but-only-prints-windows-login-screen"
         },
-        "SU-1941910": {
+        "SU-39012": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Where are the &quot;dont you dare ever ask ever again&quot; buttons on messaging apps which periodically prompt me to enable notifications on phone and desktop?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941910/where-are-the-dont-you-dare-ever-ask-ever-again-buttons-on-messaging-apps-whic"
+            "root_cause": "用戶回報終端技術障礙: Why does Snow Leopard steadfastly refuse to connect to Wi-Fi?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/39012/why-does-snow-leopard-steadfastly-refuse-to-connect-to-wi-fi"
         },
-        "SU-1866828": {
+        "SU-1941323": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: What will be my internet speed for 10Gb ethernet card on a PCI 2.0 x1 slot?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1866828/what-will-be-my-internet-speed-for-10gb-ethernet-card-on-a-pci-2-0-x1-slot"
+            "root_cause": "用戶回報終端技術障礙: How to backup a virtual server from within itself?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941323/how-to-backup-a-virtual-server-from-within-itself"
         },
-        "SU-1821955": {
+        "SU-1930998": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How do I customize the appearance of Chrome 120?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1821955/how-do-i-customize-the-appearance-of-chrome-120"
+            "root_cause": "用戶回報終端技術障礙: OBS Window Capture only captures mouse cursor when window is focused",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1930998/obs-window-capture-only-captures-mouse-cursor-when-window-is-focused"
         }
     }
 }
