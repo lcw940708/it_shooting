@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-11-29 22:24:41",
+    "updated": "2026-11-30 05:35:51",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-712730": {
+        "SU-1941911": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: &quot;Caller rejected because extension not found&quot; in asterisk",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/712730/caller-rejected-because-extension-not-found-in-asterisk"
+            "root_cause": "用戶回報終端技術障礙: How can I resume all my GitHub Copilot desktop sessions at once that failed to due some network issue?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941911/how-can-i-resume-all-my-github-copilot-desktop-sessions-at-once-that-failed-to-d"
+        },
+        "SU-1941892": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: Why won’t Apache follow a symlink it has access to?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941892/why-won-t-apache-follow-a-symlink-it-has-access-to"
+        },
+        "SU-1941910": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: Where are the &quot;dont you dare ever ask ever again&quot; buttons on messaging apps which periodically prompt me to enable notifications on phone and desktop?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941910/where-are-the-dont-you-dare-ever-ask-ever-again-buttons-on-messaging-apps-whic"
+        },
+        "SU-1866828": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: What will be my internet speed for 10Gb ethernet card on a PCI 2.0 x1 slot?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1866828/what-will-be-my-internet-speed-for-10gb-ethernet-card-on-a-pci-2-0-x1-slot"
         },
         "SU-1821955": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How do I customize the appearance of Chrome 120",
+            "root_cause": "用戶回報終端技術障礙: How do I customize the appearance of Chrome 120?",
             "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1821955/how-do-i-customize-the-appearance-of-chrome-120"
-        },
-        "SU-1941907": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Google Drive for desktop macOS: 0 bytes offline, 61.7 GB cache, downloads continued after unpinning",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941907/google-drive-for-desktop-macos-0-bytes-offline-61-7-gb-cache-downloads-contin"
-        },
-        "SU-1539765": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to remove &quot;Share with Skype&quot; from the Windows Explorer context menu",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1539765/how-to-remove-share-with-skype-from-the-windows-explorer-context-menu"
-        },
-        "SU-1616866": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to use Flash player after 12 January 2021?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1616866/how-to-use-flash-player-after-12-january-2021"
         }
     }
 }
