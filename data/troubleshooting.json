@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-01 08:26:01",
+    "updated": "2026-12-02 07:27:41",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-856297": {
+        "SU-1941948": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: What do the upstream/downstream USB ports on a monitor do?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/856297/what-do-the-upstream-downstream-usb-ports-on-a-monitor-do"
+            "root_cause": "用戶回報終端技術障礙: I have granted an LDAP group all rights, but a user in that group can&#39;t add a member. Why?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941948/i-have-granted-an-ldap-group-all-rights-but-a-user-in-that-group-cant-add-a-me"
         },
-        "SU-1941833": {
+        "SU-1941925": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Explorer.exe crashes and restarts repeatedly on Windows 11 25H2 (exception 0xc000027b in CoreMessaging.dll, Winlogon event 1002)",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941833/explorer-exe-crashes-and-restarts-repeatedly-on-windows-11-25h2-exception-0xc00"
+            "root_cause": "用戶回報終端技術障礙: How to fix a case where an Intel B580 won&#39;t output BIOS but only prints the Windows Login Screen?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941925/how-to-fix-a-case-where-an-intel-b580-wont-output-bios-but-only-prints-the-wind"
         },
-        "SU-1369902": {
+        "SU-1941910": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to force an application to use a specific network card?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1369902/how-to-force-an-application-to-use-a-specific-network-card"
+            "root_cause": "用戶回報終端技術障礙: Where are the &quot;dont you dare ever ask ever again&quot; buttons on messaging apps which periodically prompt me to enable notifications on phone and desktop?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941910/where-are-the-dont-you-dare-ever-ask-ever-again-buttons-on-messaging-apps-whic"
         },
-        "SU-1941930": {
+        "SU-1941892": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How can I remove the deletion prompt when opening a shortcut that can&#39;t resolve?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941930/how-can-i-remove-the-deletion-prompt-when-opening-a-shortcut-that-cant-resolve"
+            "root_cause": "用戶回報終端技術障礙: Why won’t Apache follow a symlink it has access to?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941892/why-won-t-apache-follow-a-symlink-it-has-access-to"
         },
-        "SU-1941459": {
+        "SU-1685798": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why does it seem that “vnstat” to only read config on initial start?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941459/why-does-it-seem-that-vnstat-to-only-read-config-on-initial-start"
+            "root_cause": "用戶回報終端技術障礙: Service &quot;dmwappushsvc&quot; in Windows 10 (other service name)",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1685798/service-dmwappushsvc-in-windows-10-other-service-name"
         }
     }
 }
