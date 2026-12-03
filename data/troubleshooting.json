@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-02 07:27:41",
+    "updated": "2026-12-03 09:41:28",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1941948": {
+        "SU-1243974": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: I have granted an LDAP group all rights, but a user in that group can&#39;t add a member. Why?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941948/i-have-granted-an-ldap-group-all-rights-but-a-user-in-that-group-cant-add-a-me"
+            "root_cause": "用戶回報終端技術障礙: Home Network Topology performance with CCTV",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1243974/home-network-topology-performance-with-cctv"
         },
-        "SU-1941925": {
+        "SU-1663921": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to fix a case where an Intel B580 won&#39;t output BIOS but only prints the Windows Login Screen?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941925/how-to-fix-a-case-where-an-intel-b580-wont-output-bios-but-only-prints-the-wind"
+            "root_cause": "用戶回報終端技術障礙: Can I configure macOS to open CSV and Excel files in Google Sheets?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1663921/can-i-configure-macos-to-open-csv-and-excel-files-in-google-sheets"
         },
-        "SU-1941910": {
+        "SU-1941978": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Where are the &quot;dont you dare ever ask ever again&quot; buttons on messaging apps which periodically prompt me to enable notifications on phone and desktop?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941910/where-are-the-dont-you-dare-ever-ask-ever-again-buttons-on-messaging-apps-whic"
+            "root_cause": "用戶回報終端技術障礙: OS drive image-level backup software with exclusion of files and folders",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941978/os-drive-image-level-backup-software-with-exclusion-of-files-and-folders"
         },
-        "SU-1941892": {
+        "SU-1125326": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why won’t Apache follow a symlink it has access to?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941892/why-won-t-apache-follow-a-symlink-it-has-access-to"
+            "root_cause": "用戶回報終端技術障礙: Ncrack:brute forcing with sock4 or 5 helps?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1125326/ncrackbrute-forcing-with-sock4-or-5-helps"
         },
-        "SU-1685798": {
+        "SU-1127157": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Service &quot;dmwappushsvc&quot; in Windows 10 (other service name)",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1685798/service-dmwappushsvc-in-windows-10-other-service-name"
+            "root_cause": "用戶回報終端技術障礙: System Error 1202 - Local device name has a remembered connection to another network resource",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1127157/system-error-1202-local-device-name-has-a-remembered-connection-to-another-net"
         }
     }
 }
