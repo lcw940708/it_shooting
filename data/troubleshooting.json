@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-03 09:41:28",
+    "updated": "2026-12-04 07:03:15",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1243974": {
+        "SU-1941993": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Home Network Topology performance with CCTV",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1243974/home-network-topology-performance-with-cctv"
+            "root_cause": "用戶回報終端技術障礙: Windows 11 taskbar search keeps loading forever and never shows results",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941993/windows-11-taskbar-search-keeps-loading-forever-and-never-shows-results"
         },
-        "SU-1663921": {
+        "SU-1941999": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Can I configure macOS to open CSV and Excel files in Google Sheets?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1663921/can-i-configure-macos-to-open-csv-and-excel-files-in-google-sheets"
+            "root_cause": "用戶回報終端技術障礙: Is this the best way to rename multiple files in a Window folder using PowerShell?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941999/is-this-the-best-way-to-rename-multiple-files-in-a-window-folder-using-powershel"
+        },
+        "SU-462785": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: Convert ssh public key to gpg",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/462785/convert-ssh-public-key-to-gpg"
+        },
+        "SU-932177": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: How can a case fan with a 8pin connector plug into the 4pin fan header on the motherboard?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/932177/how-can-a-case-fan-with-a-8pin-connector-plug-into-the-4pin-fan-header-on-the-mo"
         },
         "SU-1941978": {
             "category": "IT Helpdesk / Community Super User",
             "root_cause": "用戶回報終端技術障礙: OS drive image-level backup software with exclusion of files and folders",
             "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941978/os-drive-image-level-backup-software-with-exclusion-of-files-and-folders"
-        },
-        "SU-1125326": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Ncrack:brute forcing with sock4 or 5 helps?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1125326/ncrackbrute-forcing-with-sock4-or-5-helps"
-        },
-        "SU-1127157": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: System Error 1202 - Local device name has a remembered connection to another network resource",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1127157/system-error-1202-local-device-name-has-a-remembered-connection-to-another-net"
         }
     }
 }
