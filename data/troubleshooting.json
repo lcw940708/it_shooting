@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-04 07:03:15",
+    "updated": "2026-12-04 16:34:46",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1941993": {
+        "SU-1942004": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Windows 11 taskbar search keeps loading forever and never shows results",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941993/windows-11-taskbar-search-keeps-loading-forever-and-never-shows-results"
+            "root_cause": "用戶回報終端技術障礙: How to open a specific commit (by hash) in VS Code&#39;s multi-diff view?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942004/how-to-open-a-specific-commit-by-hash-in-vs-codes-multi-diff-view"
+        },
+        "SU-1358733": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: How to save an image from Instagram through the &quot;web developer tools&quot; of a browser (Chromium)?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1358733/how-to-save-an-image-from-instagram-through-the-web-developer-tools-of-a-brows"
+        },
+        "SU-1941697": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: Why does FFmpeg x264 encoder crashes on an otherwise stable machine?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941697/why-does-ffmpeg-x264-encoder-crashes-on-an-otherwise-stable-machine"
         },
         "SU-1941999": {
             "category": "IT Helpdesk / Community Super User",
             "root_cause": "用戶回報終端技術障礙: Is this the best way to rename multiple files in a Window folder using PowerShell?",
             "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941999/is-this-the-best-way-to-rename-multiple-files-in-a-window-folder-using-powershel"
         },
-        "SU-462785": {
+        "SU-1941993": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Convert ssh public key to gpg",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/462785/convert-ssh-public-key-to-gpg"
-        },
-        "SU-932177": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How can a case fan with a 8pin connector plug into the 4pin fan header on the motherboard?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/932177/how-can-a-case-fan-with-a-8pin-connector-plug-into-the-4pin-fan-header-on-the-mo"
-        },
-        "SU-1941978": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: OS drive image-level backup software with exclusion of files and folders",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941978/os-drive-image-level-backup-software-with-exclusion-of-files-and-folders"
+            "root_cause": "用戶回報終端技術障礙: Windows 11 taskbar search keeps loading forever and never shows results",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941993/windows-11-taskbar-search-keeps-loading-forever-and-never-shows-results"
         }
     }
 }
