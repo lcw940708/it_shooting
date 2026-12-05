@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-05 10:01:19",
+    "updated": "2026-12-05 19:44:23",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1795294": {
+        "SU-856433": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: how to find the undesirable formatting in a presentation/slides such as bold or Symbol font",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1795294/how-to-find-the-undesirable-formatting-in-a-presentation-slides-such-as-bold-or"
+            "root_cause": "用戶回報終端技術障礙: How to troubleshoot CIFS error -13 (Permission Denied)?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/856433/how-to-troubleshoot-cifs-error-13-permission-denied"
         },
-        "SU-1226205": {
+        "SU-1942015": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Which GPU (client or host) is used when running a game through RDP?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1226205/which-gpu-client-or-host-is-used-when-running-a-game-through-rdp"
+            "root_cause": "用戶回報終端技術障礙: Trying to understand TrueNAS filename order. Files were created in numerical order, then why does the file list show up in random order?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942015/trying-to-understand-truenas-filename-order-files-were-created-in-numerical-ord"
         },
-        "SU-1942008": {
+        "SU-1722115": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Are these burn marks on my motherboard?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942008/are-these-burn-marks-on-my-motherboard"
+            "root_cause": "用戶回報終端技術障礙: Is there a chmod +x equivalent in Windows 10, 11 to allow running scripts in Powershell/cmd with a specified shebang?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1722115/is-there-a-chmod-x-equivalent-in-windows-10-11-to-allow-running-scripts-in-pow"
         },
-        "SU-745371": {
+        "SU-1548347": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to make playlists for DLNA players?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/745371/how-to-make-playlists-for-dlna-players"
+            "root_cause": "用戶回報終端技術障礙: Can cpdf remove margins from PDF pages?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1548347/can-cpdf-remove-margins-from-pdf-pages"
         },
-        "SU-1942007": {
+        "SU-1698908": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: What could explain Windows PowerShell taking over one hour to load?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942007/what-could-explain-windows-powershell-taking-over-one-hour-to-load"
+            "root_cause": "用戶回報終端技術障礙: How to SSH between two servers behind firewalls (without a 3rd party server)",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1698908/how-to-ssh-between-two-servers-behind-firewalls-without-a-3rd-party-server"
         }
     }
 }
