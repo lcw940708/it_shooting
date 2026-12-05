@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-05 00:27:33",
+    "updated": "2026-12-05 10:01:19",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
+        "SU-1795294": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: how to find the undesirable formatting in a presentation/slides such as bold or Symbol font",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1795294/how-to-find-the-undesirable-formatting-in-a-presentation-slides-such-as-bold-or"
+        },
+        "SU-1226205": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: Which GPU (client or host) is used when running a game through RDP?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1226205/which-gpu-client-or-host-is-used-when-running-a-game-through-rdp"
+        },
+        "SU-1942008": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: Are these burn marks on my motherboard?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942008/are-these-burn-marks-on-my-motherboard"
+        },
+        "SU-745371": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: How to make playlists for DLNA players?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/745371/how-to-make-playlists-for-dlna-players"
+        },
         "SU-1942007": {
             "category": "IT Helpdesk / Community Super User",
             "root_cause": "用戶回報終端技術障礙: What could explain Windows PowerShell taking over one hour to load?",
             "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942007/what-could-explain-windows-powershell-taking-over-one-hour-to-load"
-        },
-        "SU-1000549": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why is my Google drive not downloading all the folders and all the files in each folder?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1000549/why-is-my-google-drive-not-downloading-all-the-folders-and-all-the-files-in-each"
-        },
-        "SU-1395152": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Will my multiple monitor (two to three 4K monitors) set up be supported on an Nvidia GeForce GTX 1060 6GB?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1395152/will-my-multiple-monitor-two-to-three-4k-monitors-set-up-be-supported-on-an-nv"
-        },
-        "SU-1941697": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why does FFmpeg x264 encoder crash on an otherwise stable machine?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941697/why-does-ffmpeg-x264-encoder-crash-on-an-otherwise-stable-machine"
-        },
-        "SU-1942004": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to open a specific commit (by hash) in VS Code&#39;s multi-diff view?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942004/how-to-open-a-specific-commit-by-hash-in-vs-codes-multi-diff-view"
         }
     }
 }
