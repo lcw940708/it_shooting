@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-06 09:44:10",
+    "updated": "2026-12-06 18:25:51",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1942027": {
+        "SU-1779392": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: My ffmpeg command causes the video image to freeze when using NVENC",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942027/my-ffmpeg-command-causes-the-video-image-to-freeze-when-using-nvenc"
+            "root_cause": "用戶回報終端技術障礙: SSH connection reset on Windows",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1779392/ssh-connection-reset-on-windows"
+        },
+        "SU-1942024": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: How can I objectively benchmark File Explorer speed and responsiveness on Windows?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942024/how-can-i-objectively-benchmark-file-explorer-speed-and-responsiveness-on-window"
         },
         "SU-1816319": {
             "category": "IT Helpdesk / Community Super User",
             "root_cause": "用戶回報終端技術障礙: On Windows, how to ensure all traffic from mobile hotspot go through local proxy server?",
             "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1816319/on-windows-how-to-ensure-all-traffic-from-mobile-hotspot-go-through-local-proxy"
         },
+        "SU-1942027": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: Why does my FFmpeg command causes the video image to freeze when using NVENC?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942027/why-does-my-ffmpeg-command-causes-the-video-image-to-freeze-when-using-nvenc"
+        },
         "SU-1942015": {
             "category": "IT Helpdesk / Community Super User",
             "root_cause": "用戶回報終端技術障礙: Trying to understand TrueNAS filename order. Files were created in numerical order, then why does the file list show up in random order?",
             "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942015/trying-to-understand-truenas-filename-order-files-were-created-in-numerical-ord"
-        },
-        "SU-1784334": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Is it normal for one P-core in a Intel Core-i5 12500H to have higher temperatures than the other cores by up to 10 &#176;C?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1784334/is-it-normal-for-one-p-core-in-a-intel-core-i5-12500h-to-have-higher-temperature"
-        },
-        "SU-934372": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Is it possible to run Bluetooth over IP?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/934372/is-it-possible-to-run-bluetooth-over-ip"
         }
     }
 }
