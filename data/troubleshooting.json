@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-05 19:44:23",
+    "updated": "2026-12-06 01:23:35",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
+        "SU-934372": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: Is it possible to run Bluetooth over IP?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/934372/is-it-possible-to-run-bluetooth-over-ip"
+        },
+        "SU-1942024": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: How can I objectively benchmark File Explorer speed and responsiveness on Windows?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942024/how-can-i-objectively-benchmark-file-explorer-speed-and-responsiveness-on-window"
+        },
+        "SU-1761328": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: Why is there a random noise in my Bose QC35 II headphones when connected to Windows 10 via Bluetooth, when the microphone is on?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1761328/why-is-there-a-random-noise-in-my-bose-qc35-ii-headphones-when-connected-to-wind"
+        },
+        "SU-1938387": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: How to capture searchable text when using a Windows utility to print to PDF?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1938387/how-to-capture-searchable-text-when-using-a-windows-utility-to-print-to-pdf"
+        },
         "SU-856433": {
             "category": "IT Helpdesk / Community Super User",
             "root_cause": "用戶回報終端技術障礙: How to troubleshoot CIFS error -13 (Permission Denied)?",
             "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/856433/how-to-troubleshoot-cifs-error-13-permission-denied"
-        },
-        "SU-1942015": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Trying to understand TrueNAS filename order. Files were created in numerical order, then why does the file list show up in random order?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942015/trying-to-understand-truenas-filename-order-files-were-created-in-numerical-ord"
-        },
-        "SU-1722115": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Is there a chmod +x equivalent in Windows 10, 11 to allow running scripts in Powershell/cmd with a specified shebang?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1722115/is-there-a-chmod-x-equivalent-in-windows-10-11-to-allow-running-scripts-in-pow"
-        },
-        "SU-1548347": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Can cpdf remove margins from PDF pages?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1548347/can-cpdf-remove-margins-from-pdf-pages"
-        },
-        "SU-1698908": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to SSH between two servers behind firewalls (without a 3rd party server)",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1698908/how-to-ssh-between-two-servers-behind-firewalls-without-a-3rd-party-server"
         }
     }
 }
