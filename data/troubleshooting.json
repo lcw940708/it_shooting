@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-06 18:25:51",
+    "updated": "2026-12-07 01:39:39",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1779392": {
+        "SU-1942035": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: SSH connection reset on Windows",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1779392/ssh-connection-reset-on-windows"
+            "root_cause": "用戶回報終端技術障礙: Why isn&#39;t this hard drive dock working?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942035/why-isnt-this-hard-drive-dock-working"
         },
-        "SU-1942024": {
+        "SU-1942034": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How can I objectively benchmark File Explorer speed and responsiveness on Windows?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942024/how-can-i-objectively-benchmark-file-explorer-speed-and-responsiveness-on-window"
+            "root_cause": "用戶回報終端技術障礙: How to force Windows to use 10 when I installed 11 on a seperate drive?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942034/how-to-force-windows-to-use-10-when-i-installed-11-on-a-seperate-drive"
         },
-        "SU-1816319": {
+        "SU-1322563": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: On Windows, how to ensure all traffic from mobile hotspot go through local proxy server?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1816319/on-windows-how-to-ensure-all-traffic-from-mobile-hotspot-go-through-local-proxy"
+            "root_cause": "用戶回報終端技術障礙: How do I pass the password to a net use command without being prompted?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1322563/how-do-i-pass-the-password-to-a-net-use-command-without-being-prompted"
         },
-        "SU-1942027": {
+        "SU-1681556": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why does my FFmpeg command causes the video image to freeze when using NVENC?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942027/why-does-my-ffmpeg-command-causes-the-video-image-to-freeze-when-using-nvenc"
+            "root_cause": "用戶回報終端技術障礙: How to run a PowerShell script at logon for all (current and future) users with elevated permissions without UAC",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1681556/how-to-run-a-powershell-script-at-logon-for-all-current-and-future-users-with"
         },
-        "SU-1942015": {
+        "SU-1942033": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Trying to understand TrueNAS filename order. Files were created in numerical order, then why does the file list show up in random order?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942015/trying-to-understand-truenas-filename-order-files-were-created-in-numerical-ord"
+            "root_cause": "用戶回報終端技術障礙: Why does a web page lose images and styling when opened through a web-based proxy?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942033/why-does-a-web-page-lose-images-and-styling-when-opened-through-a-web-based-prox"
         }
     }
 }
