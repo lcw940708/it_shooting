@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-07 01:39:39",
+    "updated": "2026-12-07 10:50:45",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1942035": {
+        "SU-1872823": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why isn&#39;t this hard drive dock working?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942035/why-isnt-this-hard-drive-dock-working"
+            "root_cause": "用戶回報終端技術障礙: Why I am I getting strange artifacts when using h264_qsv encoder and all I-Frames?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1872823/why-i-am-i-getting-strange-artifacts-when-using-h264-qsv-encoder-and-all-i-frame"
         },
-        "SU-1942034": {
+        "SU-1942041": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to force Windows to use 10 when I installed 11 on a seperate drive?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942034/how-to-force-windows-to-use-10-when-i-installed-11-on-a-seperate-drive"
+            "root_cause": "用戶回報終端技術障礙: This software can only be installed on disks running OSX",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942041/this-software-can-only-be-installed-on-disks-running-osx"
         },
-        "SU-1322563": {
+        "SU-383161": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How do I pass the password to a net use command without being prompted?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1322563/how-do-i-pass-the-password-to-a-net-use-command-without-being-prompted"
+            "root_cause": "用戶回報終端技術障礙: Lossless cutting of MPEG TS files in Windows",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/383161/lossless-cutting-of-mpeg-ts-files-in-windows"
         },
-        "SU-1681556": {
+        "SU-1940597": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to run a PowerShell script at logon for all (current and future) users with elevated permissions without UAC",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1681556/how-to-run-a-powershell-script-at-logon-for-all-current-and-future-users-with"
+            "root_cause": "用戶回報終端技術障礙: Two &quot;Sent&quot; Folders in Thunderbird: Which One Is Real?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1940597/two-sent-folders-in-thunderbird-which-one-is-real"
         },
-        "SU-1942033": {
+        "SU-1942040": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why does a web page lose images and styling when opened through a web-based proxy?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942033/why-does-a-web-page-lose-images-and-styling-when-opened-through-a-web-based-prox"
+            "root_cause": "用戶回報終端技術障礙: GitHub Copilot Chat in VS Code Web keeps saying it&#39;s still running long after the agent has finished. How can I prevent this or at least be notified?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942040/github-copilot-chat-in-vs-code-web-keeps-saying-its-still-running-long-after-th"
         }
     }
 }
