@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-07 10:50:45",
+    "updated": "2026-12-08 01:03:42",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1872823": {
+        "SU-1942050": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why I am I getting strange artifacts when using h264_qsv encoder and all I-Frames?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1872823/why-i-am-i-getting-strange-artifacts-when-using-h264-qsv-encoder-and-all-i-frame"
+            "root_cause": "用戶回報終端技術障礙: After upgrading to Windows 11, why does my previously working keyboard fail? Why &quot;Try reconnecting your device again&quot;?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942050/after-upgrading-to-windows-11-why-does-my-previously-working-keyboard-fail-why"
         },
-        "SU-1942041": {
+        "SU-1942049": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: This software can only be installed on disks running OSX",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942041/this-software-can-only-be-installed-on-disks-running-osx"
+            "root_cause": "用戶回報終端技術障礙: Bitlocker needs to be entered every boot",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942049/bitlocker-needs-to-be-entered-every-boot"
         },
-        "SU-383161": {
+        "SU-1942035": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Lossless cutting of MPEG TS files in Windows",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/383161/lossless-cutting-of-mpeg-ts-files-in-windows"
+            "root_cause": "用戶回報終端技術障礙: Why isn&#39;t this hard drive dock working?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942035/why-isnt-this-hard-drive-dock-working"
         },
-        "SU-1940597": {
+        "SU-1942046": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Two &quot;Sent&quot; Folders in Thunderbird: Which One Is Real?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1940597/two-sent-folders-in-thunderbird-which-one-is-real"
+            "root_cause": "用戶回報終端技術障礙: Why are my keyboard shortcuts no longer opening a new window?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942046/why-are-my-keyboard-shortcuts-no-longer-opening-a-new-window"
         },
-        "SU-1942040": {
+        "SU-1942047": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: GitHub Copilot Chat in VS Code Web keeps saying it&#39;s still running long after the agent has finished. How can I prevent this or at least be notified?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942040/github-copilot-chat-in-vs-code-web-keeps-saying-its-still-running-long-after-th"
+            "root_cause": "用戶回報終端技術障礙: How to Change Office 365 subscription country: Are OneDrive data and shared subs retained?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942047/how-to-change-office-365-subscription-country-are-onedrive-data-and-shared-subs"
         }
     }
 }
