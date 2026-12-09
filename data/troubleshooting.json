@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-08 12:41:02",
+    "updated": "2026-12-09 00:28:35",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
+        "SU-1942076": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: How can I disable the loud connection sound on Bose QuietComfort Ultra 2 headphones when connecting to Windows 11?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942076/how-can-i-disable-the-loud-connection-sound-on-bose-quietcomfort-ultra-2-headpho"
+        },
+        "SU-1942067": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: Public cleanup contract for AVIOContext returned by avio_open2()",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942067/public-cleanup-contract-for-aviocontext-returned-by-avio-open2"
+        },
+        "SU-1942007": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: What could explain Windows PowerShell taking over one hour to load?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942007/what-could-explain-windows-powershell-taking-over-one-hour-to-load"
+        },
         "SU-1942041": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: This software can only be installed on disks running OSX",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942041/this-software-can-only-be-installed-on-disks-running-osx"
+            "root_cause": "用戶回報終端技術障礙: Why am I getting a “This software can only be installed on disks running OSX” message?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942041/why-am-i-getting-a-this-software-can-only-be-installed-on-disks-running-osx-me"
         },
-        "SU-1053708": {
+        "SU-1942072": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to connect on windows 10 through smb to external server shared folder",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1053708/how-to-connect-on-windows-10-through-smb-to-external-server-shared-folder"
-        },
-        "SU-1752396": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to download all videos with yt-dlp from a youtube channel after the redesign?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1752396/how-to-download-all-videos-with-yt-dlp-from-a-youtube-channel-after-the-redesign"
-        },
-        "SU-1942049": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why does my BitLocker recovery key need to be entered on every cold boot?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942049/why-does-my-bitlocker-recovery-key-need-to-be-entered-on-every-cold-boot"
-        },
-        "SU-1584704": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Installing fonts with PowerShell commands in all users in windows 10",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1584704/installing-fonts-with-powershell-commands-in-all-users-in-windows-10"
+            "root_cause": "用戶回報終端技術障礙: How do I back up my Claude Sonnet 5.5?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942072/how-do-i-back-up-my-claude-sonnet-5-5"
         }
     }
 }
