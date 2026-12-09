@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-09 00:28:35",
+    "updated": "2026-12-09 14:02:05",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1942076": {
+        "SU-1450035": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How can I disable the loud connection sound on Bose QuietComfort Ultra 2 headphones when connecting to Windows 11?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942076/how-can-i-disable-the-loud-connection-sound-on-bose-quietcomfort-ultra-2-headpho"
-        },
-        "SU-1942067": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Public cleanup contract for AVIOContext returned by avio_open2()",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942067/public-cleanup-contract-for-aviocontext-returned-by-avio-open2"
-        },
-        "SU-1942007": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: What could explain Windows PowerShell taking over one hour to load?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942007/what-could-explain-windows-powershell-taking-over-one-hour-to-load"
+            "root_cause": "用戶回報終端技術障礙: How to really compress a PDF file?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1450035/how-to-really-compress-a-pdf-file"
         },
         "SU-1942041": {
             "category": "IT Helpdesk / Community Super User",
             "root_cause": "用戶回報終端技術障礙: Why am I getting a “This software can only be installed on disks running OSX” message?",
             "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942041/why-am-i-getting-a-this-software-can-only-be-installed-on-disks-running-osx-me"
         },
-        "SU-1942072": {
+        "SU-1942090": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How do I back up my Claude Sonnet 5.5?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942072/how-do-i-back-up-my-claude-sonnet-5-5"
+            "root_cause": "用戶回報終端技術障礙: How to use the Firefox browser toolbox to inspect dropdown elements?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942090/how-to-use-the-firefox-browser-toolbox-to-inspect-dropdown-elements"
+        },
+        "SU-1942092": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: Swapping Logical and Active Partitions",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942092/swapping-logical-and-active-partitions"
+        },
+        "SU-1735122": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: Why are most of the common processors&#39; bit counts powers of 2?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1735122/why-are-most-of-the-common-processors-bit-counts-powers-of-2"
         }
     }
 }
