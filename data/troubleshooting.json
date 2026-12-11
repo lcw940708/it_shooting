@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-11 00:57:14",
+    "updated": "2026-12-11 17:27:52",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1942089": {
+        "SU-1942151": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why am I getting a failure to connect to Windows SQL server when attempting to connect from Linux?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942089/why-am-i-getting-a-failure-to-connect-to-windows-sql-server-when-attempting-to-c"
+            "root_cause": "用戶回報終端技術障礙: Can&#39;t print grayscale on OfficejetPro 8020",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942151/cant-print-grayscale-on-officejetpro-8020"
         },
-        "SU-1396724": {
+        "SU-100360": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to find cells that reference the current cell in LibreOffice Calc spreadsheet?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1396724/how-to-find-cells-that-reference-the-current-cell-in-libreoffice-calc-spreadshee"
+            "root_cause": "用戶回報終端技術障礙: How can I remove malicious spyware, malware, adware, viruses, trojans or rootkits from my PC?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/100360/how-can-i-remove-malicious-spyware-malware-adware-viruses-trojans-or-rootkit"
         },
-        "SU-1440199": {
+        "SU-505096": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How can I force a complete load in a webpage?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1440199/how-can-i-force-a-complete-load-in-a-webpage"
+            "root_cause": "用戶回報終端技術障礙: How do I get the Windows 8 Desktop to stop refreshing itself while I&#39;m working?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/505096/how-do-i-get-the-windows-8-desktop-to-stop-refreshing-itself-while-im-working"
         },
-        "SU-1032191": {
+        "SU-1644679": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to open a new Firefox tab in reader view?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1032191/how-to-open-a-new-firefox-tab-in-reader-view"
+            "root_cause": "用戶回報終端技術障礙: How to view &quot;last updated&quot; date in the Microsoft Windows App Store?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1644679/how-to-view-last-updated-date-in-the-microsoft-windows-app-store"
         },
-        "SU-1637544": {
+        "SU-1179520": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How do I exit an SSH connection in Windows?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1637544/how-do-i-exit-an-ssh-connection-in-windows"
+            "root_cause": "用戶回報終端技術障礙: Intel&#174; Dynamic Platform and Thermal Framework (DPTF) for Linux",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1179520/intel-dynamic-platform-and-thermal-framework-dptf-for-linux"
         }
     }
 }
