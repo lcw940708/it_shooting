@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-10 06:01:50",
+    "updated": "2026-12-11 00:57:14",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1942114": {
+        "SU-1942089": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: how to parse and print a webpage that has overlapping text",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942114/how-to-parse-and-print-a-webpage-that-has-overlapping-text"
+            "root_cause": "用戶回報終端技術障礙: Why am I getting a failure to connect to Windows SQL server when attempting to connect from Linux?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942089/why-am-i-getting-a-failure-to-connect-to-windows-sql-server-when-attempting-to-c"
         },
-        "SU-1942112": {
+        "SU-1396724": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: What do I need to watch out for with a 12V-2x6, and how do I use it safely?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942112/what-do-i-need-to-watch-out-for-with-a-12v-2x6-and-how-do-i-use-it-safely"
+            "root_cause": "用戶回報終端技術障礙: How to find cells that reference the current cell in LibreOffice Calc spreadsheet?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1396724/how-to-find-cells-that-reference-the-current-cell-in-libreoffice-calc-spreadshee"
         },
-        "SU-1942110": {
+        "SU-1440199": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How can I stop my Blue Yeti Nano from blinking orange/amber on Windows?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942110/how-can-i-stop-my-blue-yeti-nano-from-blinking-orange-amber-on-windows"
+            "root_cause": "用戶回報終端技術障礙: How can I force a complete load in a webpage?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1440199/how-can-i-force-a-complete-load-in-a-webpage"
         },
-        "SU-1942107": {
+        "SU-1032191": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Blue Yeti Nano microphone test stuck at 1% volume on Windows 11: how to increase it?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942107/blue-yeti-nano-microphone-test-stuck-at-1-volume-on-windows-11-how-to-increase"
+            "root_cause": "用戶回報終端技術障礙: How to open a new Firefox tab in reader view?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1032191/how-to-open-a-new-firefox-tab-in-reader-view"
         },
-        "SU-1805683": {
+        "SU-1637544": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Create a new column in Power BI from values from a second table",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1805683/create-a-new-column-in-power-bi-from-values-from-a-second-table"
+            "root_cause": "用戶回報終端技術障礙: How do I exit an SSH connection in Windows?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1637544/how-do-i-exit-an-ssh-connection-in-windows"
         }
     }
 }
