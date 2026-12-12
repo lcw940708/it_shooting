@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-11 17:27:52",
+    "updated": "2026-12-12 09:01:53",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1942151": {
+        "SU-1448008": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Can&#39;t print grayscale on OfficejetPro 8020",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942151/cant-print-grayscale-on-officejetpro-8020"
+            "root_cause": "用戶回報終端技術障礙: How do I strip file extensions from files found with find in MacOS shell",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1448008/how-do-i-strip-file-extensions-from-files-found-with-find-in-macos-shell"
         },
-        "SU-100360": {
+        "SU-75614": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How can I remove malicious spyware, malware, adware, viruses, trojans or rootkits from my PC?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/100360/how-can-i-remove-malicious-spyware-malware-adware-viruses-trojans-or-rootkit"
+            "root_cause": "用戶回報終端技術障礙: Take a screenshot from command line in Windows",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/75614/take-a-screenshot-from-command-line-in-windows"
         },
-        "SU-505096": {
+        "SU-917597": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How do I get the Windows 8 Desktop to stop refreshing itself while I&#39;m working?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/505096/how-do-i-get-the-windows-8-desktop-to-stop-refreshing-itself-while-im-working"
+            "root_cause": "用戶回報終端技術障礙: Unable to load a required virtual machine component and it&#39;s not KB3045999 fault",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/917597/unable-to-load-a-required-virtual-machine-component-and-its-not-kb3045999-fault"
         },
-        "SU-1644679": {
+        "SU-1656848": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to view &quot;last updated&quot; date in the Microsoft Windows App Store?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1644679/how-to-view-last-updated-date-in-the-microsoft-windows-app-store"
+            "root_cause": "用戶回報終端技術障礙: Is it possible to keep a bookmark, even after having replaced the corresponding text?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1656848/is-it-possible-to-keep-a-bookmark-even-after-having-replaced-the-corresponding"
         },
-        "SU-1179520": {
+        "SU-1942046": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Intel&#174; Dynamic Platform and Thermal Framework (DPTF) for Linux",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1179520/intel-dynamic-platform-and-thermal-framework-dptf-for-linux"
+            "root_cause": "用戶回報終端技術障礙: Why are my keyboard shortcuts no longer opening a new window?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942046/why-are-my-keyboard-shortcuts-no-longer-opening-a-new-window"
         }
     }
 }
