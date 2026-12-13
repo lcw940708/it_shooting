@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-12 09:01:53",
+    "updated": "2026-12-13 01:43:34",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1448008": {
+        "SU-1749342": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How do I strip file extensions from files found with find in MacOS shell",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1448008/how-do-i-strip-file-extensions-from-files-found-with-find-in-macos-shell"
+            "root_cause": "用戶回報終端技術障礙: rsync &quot;File name too long (36)&quot; error for filenames with UTF-8 characters",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1749342/rsync-file-name-too-long-36-error-for-filenames-with-utf-8-characters"
         },
-        "SU-75614": {
+        "SU-713435": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Take a screenshot from command line in Windows",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/75614/take-a-screenshot-from-command-line-in-windows"
+            "root_cause": "用戶回報終端技術障礙: What is the easiest way to generate QR codes?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/713435/what-is-the-easiest-way-to-generate-qr-codes"
         },
-        "SU-917597": {
+        "SU-1942170": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Unable to load a required virtual machine component and it&#39;s not KB3045999 fault",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/917597/unable-to-load-a-required-virtual-machine-component-and-its-not-kb3045999-fault"
+            "root_cause": "用戶回報終端技術障礙: Why am I having bizarre problems after 2026-12 Security Update (KB5143579) (26200.10251) on Windows 11?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942170/why-am-i-having-bizarre-problems-after-2026-12-security-update-kb5143579-2620"
         },
-        "SU-1656848": {
+        "SU-925831": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Is it possible to keep a bookmark, even after having replaced the corresponding text?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1656848/is-it-possible-to-keep-a-bookmark-even-after-having-replaced-the-corresponding"
+            "root_cause": "用戶回報終端技術障礙: Escape-backspace behavior in fish shell like in other shells",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/925831/escape-backspace-behavior-in-fish-shell-like-in-other-shells"
         },
-        "SU-1942046": {
+        "SU-1942070": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why are my keyboard shortcuts no longer opening a new window?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942046/why-are-my-keyboard-shortcuts-no-longer-opening-a-new-window"
+            "root_cause": "用戶回報終端技術障礙: CSS file to remove Nova rounded corners in Firefox?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942070/css-file-to-remove-nova-rounded-corners-in-firefox"
         }
     }
 }
