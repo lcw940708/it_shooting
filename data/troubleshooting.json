@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-13 01:43:34",
+    "updated": "2026-12-13 15:20:21",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1749342": {
+        "SU-1942165": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: rsync &quot;File name too long (36)&quot; error for filenames with UTF-8 characters",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1749342/rsync-file-name-too-long-36-error-for-filenames-with-utf-8-characters"
+            "root_cause": "用戶回報終端技術障礙: Why does Word re-open closed files on a reboot?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942165/why-does-word-re-open-closed-files-on-a-reboot"
         },
-        "SU-713435": {
+        "SU-818820": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: What is the easiest way to generate QR codes?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/713435/what-is-the-easiest-way-to-generate-qr-codes"
+            "root_cause": "用戶回報終端技術障礙: Changing a picture background to transparent in word 2013",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/818820/changing-a-picture-background-to-transparent-in-word-2013"
         },
-        "SU-1942170": {
+        "SU-1427423": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why am I having bizarre problems after 2026-12 Security Update (KB5143579) (26200.10251) on Windows 11?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942170/why-am-i-having-bizarre-problems-after-2026-12-security-update-kb5143579-2620"
+            "root_cause": "用戶回報終端技術障礙: Download m3u8 video in Windows",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1427423/download-m3u8-video-in-windows"
         },
-        "SU-925831": {
+        "SU-1680298": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Escape-backspace behavior in fish shell like in other shells",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/925831/escape-backspace-behavior-in-fish-shell-like-in-other-shells"
+            "root_cause": "用戶回報終端技術障礙: Audio isn&#39;t syns when Combine audio.m3u8 and video.m3u8",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1680298/audio-isnt-syns-when-combine-audio-m3u8-and-video-m3u8"
         },
-        "SU-1942070": {
+        "SU-1592647": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: CSS file to remove Nova rounded corners in Firefox?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942070/css-file-to-remove-nova-rounded-corners-in-firefox"
+            "root_cause": "用戶回報終端技術障礙: HLS video become corrupted if using FFmpeg to download it",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1592647/hls-video-become-corrupted-if-using-ffmpeg-to-download-it"
         }
     }
 }
