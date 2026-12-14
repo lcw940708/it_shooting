@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-13 15:20:21",
+    "updated": "2026-12-14 05:59:45",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1942165": {
+        "SU-1823587": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why does Word re-open closed files on a reboot?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942165/why-does-word-re-open-closed-files-on-a-reboot"
+            "root_cause": "用戶回報終端技術障礙: Search multiple words in web page with a regular expression or other means",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1823587/search-multiple-words-in-web-page-with-a-regular-expression-or-other-means"
         },
-        "SU-818820": {
+        "SU-1941591": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Changing a picture background to transparent in word 2013",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/818820/changing-a-picture-background-to-transparent-in-word-2013"
+            "root_cause": "用戶回報終端技術障礙: How can I open the current session&#39;s data folder in File Explorer from the GitHub Copilot desktop app?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941591/how-can-i-open-the-current-sessions-data-folder-in-file-explorer-from-the-githu"
         },
-        "SU-1427423": {
+        "SU-1942190": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Download m3u8 video in Windows",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1427423/download-m3u8-video-in-windows"
+            "root_cause": "用戶回報終端技術障礙: Safe to delete &quot;archives&quot; subfolder, in &quot;storage&quot; folder, for a Mozilla Firefox profile?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942190/safe-to-delete-archives-subfolder-in-storage-folder-for-a-mozilla-firefox"
         },
-        "SU-1680298": {
+        "SU-1942191": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Audio isn&#39;t syns when Combine audio.m3u8 and video.m3u8",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1680298/audio-isnt-syns-when-combine-audio-m3u8-and-video-m3u8"
+            "root_cause": "用戶回報終端技術障礙: Why don’t my headphones play specific sounds on my computer only?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942191/why-don-t-my-headphones-play-specific-sounds-on-my-computer-only"
         },
-        "SU-1592647": {
+        "SU-776012": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: HLS video become corrupted if using FFmpeg to download it",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1592647/hls-video-become-corrupted-if-using-ffmpeg-to-download-it"
+            "root_cause": "用戶回報終端技術障礙: Windows Version of ZFS",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/776012/windows-version-of-zfs"
         }
     }
 }
