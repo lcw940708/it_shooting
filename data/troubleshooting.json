@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-14 05:59:45",
+    "updated": "2026-12-15 01:10:25",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1823587": {
+        "SU-1942202": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Search multiple words in web page with a regular expression or other means",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1823587/search-multiple-words-in-web-page-with-a-regular-expression-or-other-means"
+            "root_cause": "用戶回報終端技術障礙: Why can’t I upgrade the firmware on an OKI MB491 printer?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942202/why-can-t-i-upgrade-the-firmware-on-an-oki-mb491-printer"
         },
-        "SU-1941591": {
+        "SU-1942211": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How can I open the current session&#39;s data folder in File Explorer from the GitHub Copilot desktop app?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941591/how-can-i-open-the-current-sessions-data-folder-in-file-explorer-from-the-githu"
+            "root_cause": "用戶回報終端技術障礙: How safe is deleting Package_for_RollupFix~31bf3856ad364e35~amd64~~19041.7807.1.49?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942211/how-safe-is-deleting-package-for-rollupfix31bf3856ad364e35amd6419041-7807-1"
         },
-        "SU-1942190": {
+        "SU-1829556": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Safe to delete &quot;archives&quot; subfolder, in &quot;storage&quot; folder, for a Mozilla Firefox profile?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942190/safe-to-delete-archives-subfolder-in-storage-folder-for-a-mozilla-firefox"
+            "root_cause": "用戶回報終端技術障礙: How to change pinned Taskbar Icon of Whatsapp?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1829556/how-to-change-pinned-taskbar-icon-of-whatsapp"
         },
-        "SU-1942191": {
+        "SU-1942206": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why don’t my headphones play specific sounds on my computer only?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942191/why-don-t-my-headphones-play-specific-sounds-on-my-computer-only"
+            "root_cause": "用戶回報終端技術障礙: How to add a podcast to Rhythmbox 3.5.1?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942206/how-to-add-a-podcast-to-rhythmbox-3-5-1"
         },
-        "SU-776012": {
+        "SU-1942107": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Windows Version of ZFS",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/776012/windows-version-of-zfs"
+            "root_cause": "用戶回報終端技術障礙: Blue Yeti Nano microphone test stuck at 1% volume on Windows 11: how to increase it?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942107/blue-yeti-nano-microphone-test-stuck-at-1-volume-on-windows-11-how-to-increase"
         }
     }
 }
