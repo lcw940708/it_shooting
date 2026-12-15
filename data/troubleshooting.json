@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-15 01:10:25",
+    "updated": "2026-12-15 21:02:41",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1942202": {
+        "SU-1942224": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why can’t I upgrade the firmware on an OKI MB491 printer?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942202/why-can-t-i-upgrade-the-firmware-on-an-oki-mb491-printer"
+            "root_cause": "用戶回報終端技術障礙: How to install the Python module “mathutils” on Windows?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942224/how-to-install-the-python-module-mathutils-on-windows"
         },
-        "SU-1942211": {
+        "SU-1942228": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How safe is deleting Package_for_RollupFix~31bf3856ad364e35~amd64~~19041.7807.1.49?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942211/how-safe-is-deleting-package-for-rollupfix31bf3856ad364e35amd6419041-7807-1"
+            "root_cause": "用戶回報終端技術障礙: How to disable media controls for wired headphones?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942228/how-to-disable-media-controls-for-wired-headphones"
         },
-        "SU-1829556": {
+        "SU-1942235": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to change pinned Taskbar Icon of Whatsapp?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1829556/how-to-change-pinned-taskbar-icon-of-whatsapp"
+            "root_cause": "用戶回報終端技術障礙: Why does dragging the Recycle Bin into `Start Menu\\Programs` behave differently, e.g. compared to dragging into Documents?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942235/why-does-dragging-the-recycle-bin-into-start-menu-programs-behave-differently"
         },
-        "SU-1942206": {
+        "SU-1942232": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to add a podcast to Rhythmbox 3.5.1?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942206/how-to-add-a-podcast-to-rhythmbox-3-5-1"
+            "root_cause": "用戶回報終端技術障礙: Some of my WinKey shortcuts stopped working",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942232/some-of-my-winkey-shortcuts-stopped-working"
         },
-        "SU-1942107": {
+        "SU-1942225": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Blue Yeti Nano microphone test stuck at 1% volume on Windows 11: how to increase it?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942107/blue-yeti-nano-microphone-test-stuck-at-1-volume-on-windows-11-how-to-increase"
+            "root_cause": "用戶回報終端技術障礙: Why doesn&#39;t curl need BBR congestion control to download fast while iperf3/ssh/rsync/firefox/... does?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942225/why-doesnt-curl-need-bbr-congestion-control-to-download-fast-while-iperf3-ssh-r"
         }
     }
 }
