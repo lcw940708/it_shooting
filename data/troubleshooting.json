@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-15 21:02:41",
+    "updated": "2026-12-16 09:40:34",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1942224": {
+        "SU-1810249": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to install the Python module “mathutils” on Windows?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942224/how-to-install-the-python-module-mathutils-on-windows"
+            "root_cause": "用戶回報終端技術障礙: How to disable rounded corners in Microsoft Edge?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1810249/how-to-disable-rounded-corners-in-microsoft-edge"
         },
-        "SU-1942228": {
+        "SU-1220336": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to disable media controls for wired headphones?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942228/how-to-disable-media-controls-for-wired-headphones"
+            "root_cause": "用戶回報終端技術障礙: How do you download a PDF from Viewer.js?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1220336/how-do-you-download-a-pdf-from-viewer-js"
         },
-        "SU-1942235": {
+        "SU-93503": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why does dragging the Recycle Bin into `Start Menu\\Programs` behave differently, e.g. compared to dragging into Documents?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942235/why-does-dragging-the-recycle-bin-into-start-menu-programs-behave-differently"
+            "root_cause": "用戶回報終端技術障礙: How to convert selected text to sentence case?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/93503/how-to-convert-selected-text-to-sentence-case"
+        },
+        "SU-386530": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: How to force one task to start immediately after another task finishes in Microsoft Project?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/386530/how-to-force-one-task-to-start-immediately-after-another-task-finishes-in-micros"
         },
         "SU-1942232": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Some of my WinKey shortcuts stopped working",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942232/some-of-my-winkey-shortcuts-stopped-working"
-        },
-        "SU-1942225": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why doesn&#39;t curl need BBR congestion control to download fast while iperf3/ssh/rsync/firefox/... does?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942225/why-doesnt-curl-need-bbr-congestion-control-to-download-fast-while-iperf3-ssh-r"
+            "root_cause": "用戶回報終端技術障礙: Why have some of my WinKey shortcuts stopped working?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942232/why-have-some-of-my-winkey-shortcuts-stopped-working"
         }
     }
 }
