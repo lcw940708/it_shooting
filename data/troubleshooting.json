@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-16 09:40:34",
+    "updated": "2026-12-16 19:44:26",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1810249": {
+        "SU-1942004": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to disable rounded corners in Microsoft Edge?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1810249/how-to-disable-rounded-corners-in-microsoft-edge"
+            "root_cause": "用戶回報終端技術障礙: How to open a specific commit (by hash) in VS Code&#39;s multi-diff view?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942004/how-to-open-a-specific-commit-by-hash-in-vs-codes-multi-diff-view"
         },
-        "SU-1220336": {
+        "SU-315134": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How do you download a PDF from Viewer.js?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1220336/how-do-you-download-a-pdf-from-viewer-js"
+            "root_cause": "用戶回報終端技術障礙: Why does my flash drive speed slow down when copying files?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/315134/why-does-my-flash-drive-speed-slow-down-when-copying-files"
         },
-        "SU-93503": {
+        "SU-746708": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to convert selected text to sentence case?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/93503/how-to-convert-selected-text-to-sentence-case"
+            "root_cause": "用戶回報終端技術障礙: Why is my Focusrite Scarlett 2i4 no longer recognized?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/746708/why-is-my-focusrite-scarlett-2i4-no-longer-recognized"
         },
-        "SU-386530": {
+        "SU-1942251": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to force one task to start immediately after another task finishes in Microsoft Project?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/386530/how-to-force-one-task-to-start-immediately-after-another-task-finishes-in-micros"
+            "root_cause": "用戶回報終端技術障礙: How to make macOS think it is opening a program for the first time ever?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942251/how-to-make-macos-think-it-is-opening-a-program-for-the-first-time-ever"
         },
-        "SU-1942232": {
+        "SU-1939290": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why have some of my WinKey shortcuts stopped working?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942232/why-have-some-of-my-winkey-shortcuts-stopped-working"
+            "root_cause": "用戶回報終端技術障礙: How to configure DNS for a dynamic Tun2Socks?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1939290/how-to-configure-dns-for-a-dynamic-tun2socks"
         }
     }
 }
