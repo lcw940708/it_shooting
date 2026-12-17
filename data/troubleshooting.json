@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-16 19:44:26",
+    "updated": "2026-12-17 01:14:24",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1942004": {
+        "SU-1095370": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to open a specific commit (by hash) in VS Code&#39;s multi-diff view?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942004/how-to-open-a-specific-commit-by-hash-in-vs-codes-multi-diff-view"
+            "root_cause": "用戶回報終端技術障礙: Why is “rpcsvchost” using 99% CPU on a MacBook Pro (Late 2011)?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1095370/why-is-rpcsvchost-using-99-cpu-on-a-macbook-pro-late-2011"
         },
-        "SU-315134": {
+        "SU-1861864": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why does my flash drive speed slow down when copying files?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/315134/why-does-my-flash-drive-speed-slow-down-when-copying-files"
+            "root_cause": "用戶回報終端技術障礙: Dropbox not auto updating on Linux",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1861864/dropbox-not-auto-updating-on-linux"
         },
-        "SU-746708": {
+        "SU-1942198": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why is my Focusrite Scarlett 2i4 no longer recognized?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/746708/why-is-my-focusrite-scarlett-2i4-no-longer-recognized"
+            "root_cause": "用戶回報終端技術障礙: Fix Missing NVidia GPU and Label - Kubuntu 26.04 LTS",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942198/fix-missing-nvidia-gpu-and-label-kubuntu-26-04-lts"
         },
-        "SU-1942251": {
+        "SU-1002685": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to make macOS think it is opening a program for the first time ever?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942251/how-to-make-macos-think-it-is-opening-a-program-for-the-first-time-ever"
+            "root_cause": "用戶回報終端技術障礙: rEFInd lists extra boot options and trying to remove them isn&#39;t working",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1002685/refind-lists-extra-boot-options-and-trying-to-remove-them-isnt-working"
         },
-        "SU-1939290": {
+        "SU-1217684": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to configure DNS for a dynamic Tun2Socks?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1939290/how-to-configure-dns-for-a-dynamic-tun2socks"
+            "root_cause": "用戶回報終端技術障礙: Cannot find &quot;Fallback boot loader&quot; of rEFInd",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1217684/cannot-find-fallback-boot-loader-of-refind"
         }
     }
 }
