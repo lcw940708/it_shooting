@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-17 07:57:25",
+    "updated": "2026-12-17 14:52:58",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1942263": {
+        "SU-848097": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How do I find out what is moz-extension+++de50ed3a-7f77-40bc-af2e-c5953d30edbb?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942263/how-do-i-find-out-what-is-moz-extensionde50ed3a-7f77-40bc-af2e-c5953d30edbb"
+            "root_cause": "用戶回報終端技術障礙: Adding a Bookmark Table in a Document",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/848097/adding-a-bookmark-table-in-a-document"
         },
-        "SU-1942089": {
+        "SU-1942277": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why am I getting a failure to connect to Windows SQL server when attempting to connect from Linux?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942089/why-am-i-getting-a-failure-to-connect-to-windows-sql-server-when-attempting-to-c"
+            "root_cause": "用戶回報終端技術障礙: How to create tmux menu?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942277/how-to-create-tmux-menu"
         },
-        "SU-1861864": {
+        "SU-1667411": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why isn’t Dropbox auto updating on Ubuntu Linux?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1861864/why-isn-t-dropbox-auto-updating-on-ubuntu-linux"
+            "root_cause": "用戶回報終端技術障礙: How to add an USB printer to the print management tool in Windows server?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1667411/how-to-add-an-usb-printer-to-the-print-management-tool-in-windows-server"
         },
-        "SU-1942251": {
+        "SU-87221": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to make macOS think it is opening a program for the first time ever?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942251/how-to-make-macos-think-it-is-opening-a-program-for-the-first-time-ever"
+            "root_cause": "用戶回報終端技術障礙: How can I mount an external hard drive in a VirtualBox machine",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/87221/how-can-i-mount-an-external-hard-drive-in-a-virtualbox-machine"
         },
-        "SU-1095370": {
+        "SU-1942273": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why is “rpcsvchost” using 99% CPU on a MacBook Pro (Late 2011)?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1095370/why-is-rpcsvchost-using-99-cpu-on-a-macbook-pro-late-2011"
+            "root_cause": "用戶回報終端技術障礙: Audio crackling on YouTube videos specifically?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942273/audio-crackling-on-youtube-videos-specifically"
         }
     }
 }
