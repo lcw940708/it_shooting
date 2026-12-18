@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-18 14:35:35",
+    "updated": "2026-12-18 20:15:43",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1942033": {
+        "SU-1599715": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why does a web page lose images and styling when opened through a web-based proxy?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942033/why-does-a-web-page-lose-images-and-styling-when-opened-through-a-web-based-prox"
+            "root_cause": "用戶回報終端技術障礙: Getting a very slow startup on Ubuntu 20. Seems to be stuck around the stage where the Gnome screen appears",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1599715/getting-a-very-slow-startup-on-ubuntu-20-seems-to-be-stuck-around-the-stage-whe"
         },
-        "SU-1882203": {
+        "SU-1942301": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to override Intel internal GPU clock speed effectively overriding the automatic clock management to allow the GPU to run at maximum performance?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1882203/how-to-override-intel-internal-gpu-clock-speed-effectively-overriding-the-automa"
+            "root_cause": "用戶回報終端技術障礙: Download Google Drive Files without ZIP With Pause &amp; Resume Feature",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942301/download-google-drive-files-without-zip-with-pause-resume-feature"
         },
-        "SU-1942273": {
+        "SU-1942300": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why is my audio crackling specifically on YouTube videos?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942273/why-is-my-audio-crackling-specifically-on-youtube-videos"
+            "root_cause": "用戶回報終端技術障礙: How can I configure QoS on my Baynet BN-XP1200 router",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942300/how-can-i-configure-qos-on-my-baynet-bn-xp1200-router"
         },
-        "SU-1001755": {
+        "SU-633749": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: bash - return array from function and display contents",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1001755/bash-return-array-from-function-and-display-contents"
+            "root_cause": "用戶回報終端技術障礙: Is it possible to monitor CPU Temperature with Windows Performance Monitor?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/633749/is-it-possible-to-monitor-cpu-temperature-with-windows-performance-monitor"
         },
-        "SU-547868": {
+        "SU-1930565": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Obtaining rsh on Windows 7 Professional",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/547868/obtaining-rsh-on-windows-7-professional"
+            "root_cause": "用戶回報終端技術障礙: What is constantly taking space on my computer?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1930565/what-is-constantly-taking-space-on-my-computer"
         }
     }
 }
