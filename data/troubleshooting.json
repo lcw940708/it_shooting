@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-17 20:13:04",
+    "updated": "2026-12-18 01:08:00",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1942282": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: HD61WW motherboard not booting in windows after BIOS UPDATE",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942282/hd61ww-motherboard-not-booting-in-windows-after-bios-update"
-        },
         "SU-1942273": {
             "category": "IT Helpdesk / Community Super User",
             "root_cause": "用戶回報終端技術障礙: Why is my audio crackling specifically on YouTube videos?",
             "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942273/why-is-my-audio-crackling-specifically-on-youtube-videos"
         },
-        "SU-1942269": {
+        "SU-1882203": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: BitLocker won&#39;t turn on after Windows 10 to Windows 11 26H2 upgrade: error 0x80070057 / 0x80310067, TPM protector can&#39;t be added",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942269/bitlocker-wont-turn-on-after-windows-10-to-windows-11-26h2-upgrade-error-0x800"
+            "root_cause": "用戶回報終端技術障礙: How to override Intel internal GPU clock speed effectively overriding the automatic clock management to allow the GPU to run at maximum performance?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1882203/how-to-override-intel-internal-gpu-clock-speed-effectively-overriding-the-automa"
+        },
+        "SU-1711457": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: How to connect datapoints in a scatter plot in Excel?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1711457/how-to-connect-datapoints-in-a-scatter-plot-in-excel"
         },
         "SU-1942232": {
             "category": "IT Helpdesk / Community Super User",
             "root_cause": "用戶回報終端技術障礙: Why have some of my WinKey shortcuts stopped working?",
             "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942232/why-have-some-of-my-winkey-shortcuts-stopped-working"
         },
-        "SU-1942279": {
+        "SU-1217509": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: mDNS .local address intermittently fails to resolve on Windows",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942279/mdns-local-address-intermittently-fails-to-resolve-on-windows"
+            "root_cause": "用戶回報終端技術障礙: uploading videos to Instagram from PC",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1217509/uploading-videos-to-instagram-from-pc"
         }
     }
 }
