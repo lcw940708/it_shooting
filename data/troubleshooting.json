@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-18 07:36:48",
+    "updated": "2026-12-18 14:35:35",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-123739": {
+        "SU-1942033": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: NTFS on the mac - worth paying for?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/123739/ntfs-on-the-mac-worth-paying-for"
+            "root_cause": "用戶回報終端技術障礙: Why does a web page lose images and styling when opened through a web-based proxy?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942033/why-does-a-web-page-lose-images-and-styling-when-opened-through-a-web-based-prox"
         },
-        "SU-45176": {
+        "SU-1882203": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to disable on screen keyboard on logon?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/45176/how-to-disable-on-screen-keyboard-on-logon"
-        },
-        "SU-1634464": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Not able to change backlight pattern on HyperX Alloy FPS Pro on Mac",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1634464/not-able-to-change-backlight-pattern-on-hyperx-alloy-fps-pro-on-mac"
-        },
-        "SU-139602": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to split pages of scanned a PDF?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/139602/how-to-split-pages-of-scanned-a-pdf"
+            "root_cause": "用戶回報終端技術障礙: How to override Intel internal GPU clock speed effectively overriding the automatic clock management to allow the GPU to run at maximum performance?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1882203/how-to-override-intel-internal-gpu-clock-speed-effectively-overriding-the-automa"
         },
         "SU-1942273": {
             "category": "IT Helpdesk / Community Super User",
             "root_cause": "用戶回報終端技術障礙: Why is my audio crackling specifically on YouTube videos?",
             "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942273/why-is-my-audio-crackling-specifically-on-youtube-videos"
+        },
+        "SU-1001755": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: bash - return array from function and display contents",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1001755/bash-return-array-from-function-and-display-contents"
+        },
+        "SU-547868": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: Obtaining rsh on Windows 7 Professional",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/547868/obtaining-rsh-on-windows-7-professional"
         }
     }
 }
