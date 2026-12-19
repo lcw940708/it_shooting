@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-19 07:17:49",
+    "updated": "2026-12-19 13:45:19",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
+        "SU-1942277": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: How to create tmux menu?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942277/how-to-create-tmux-menu"
+        },
+        "SU-1049606": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: How to reduce generated GIF size using FFmpeg?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1049606/how-to-reduce-generated-gif-size-using-ffmpeg"
+        },
+        "SU-1738216": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: Windows File Explorer Icon is wrong in Task Manager",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1738216/windows-file-explorer-icon-is-wrong-in-task-manager"
+        },
         "SU-1942307": {
             "category": "IT Helpdesk / Community Super User",
             "root_cause": "用戶回報終端技術障礙: Is there a better way of getting my phone to connect slower WiFi devices to my home network?",
             "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942307/is-there-a-better-way-of-getting-my-phone-to-connect-slower-wifi-devices-to-my-h"
         },
-        "SU-1533714": {
+        "SU-1626322": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: is there any option ntpq for the ntp server connectivity test like ntpdate -d command?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1533714/is-there-any-option-ntpq-for-the-ntp-server-connectivity-test-like-ntpdate-d-co"
-        },
-        "SU-1942305": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How can I get Bluetooth to work on a Dell Precision M4600 running Windows !0?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942305/how-can-i-get-bluetooth-to-work-on-a-dell-precision-m4600-running-windows-0"
-        },
-        "SU-837531": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Is it possible to install Windows on an unsupported filesystem?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/837531/is-it-possible-to-install-windows-on-an-unsupported-filesystem"
-        },
-        "SU-1942303": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to allocate specific sector to a file on BTRFS setup?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942303/how-to-allocate-specific-sector-to-a-file-on-btrfs-setup"
+            "root_cause": "用戶回報終端技術障礙: Ping failing &quot;Destination Host Unreachable&quot;",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1626322/ping-failing-destination-host-unreachable"
         }
     }
 }
