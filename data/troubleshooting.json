@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-19 17:59:51",
+    "updated": "2026-12-19 21:03:56",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
+        "SU-516919": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: Can I safely connect a USB 2.0/1.1 internal pin block to a USB3.0 motherboard header?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/516919/can-i-safely-connect-a-usb-2-0-1-1-internal-pin-block-to-a-usb3-0-motherboard-he"
+        },
+        "SU-1942320": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: Will a Intel&#174; Core™ i7-2600 Processor work in a Intel DQ67SW board?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942320/will-a-intel-core-i7-2600-processor-work-in-a-intel-dq67sw-board"
+        },
         "SU-1937515": {
             "category": "IT Helpdesk / Community Super User",
             "root_cause": "用戶回報終端技術障礙: How can I copy a website to local files?",
             "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1937515/how-can-i-copy-a-website-to-local-files"
         },
-        "SU-1135339": {
+        "SU-1942282": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why can&#39;t I block connections to Google via a HOSTS file?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1135339/why-cant-i-block-connections-to-google-via-a-hosts-file"
+            "root_cause": "用戶回報終端技術障礙: Why isn’t my HD61WW motherboard booting in Windows after BIOS update?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942282/why-isn-t-my-hd61ww-motherboard-booting-in-windows-after-bios-update"
         },
-        "SU-341068": {
+        "SU-1942232": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How can I load my last tabs into Chrome using Last Tabs, Last Session files?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/341068/how-can-i-load-my-last-tabs-into-chrome-using-last-tabs-last-session-files"
-        },
-        "SU-966951": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Where does Windows 10 keep the welcome images?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/966951/where-does-windows-10-keep-the-welcome-images"
-        },
-        "SU-1842476": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why does my PC stay on after Windows shuts down?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1842476/why-does-my-pc-stay-on-after-windows-shuts-down"
+            "root_cause": "用戶回報終端技術障礙: How to fix when some of my WinKey shortcuts stop working?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942232/how-to-fix-when-some-of-my-winkey-shortcuts-stop-working"
         }
     }
 }
