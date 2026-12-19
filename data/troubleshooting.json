@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-19 13:45:19",
+    "updated": "2026-12-19 17:59:51",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1942277": {
+        "SU-1937515": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to create tmux menu?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942277/how-to-create-tmux-menu"
+            "root_cause": "用戶回報終端技術障礙: How can I copy a website to local files?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1937515/how-can-i-copy-a-website-to-local-files"
         },
-        "SU-1049606": {
+        "SU-1135339": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to reduce generated GIF size using FFmpeg?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1049606/how-to-reduce-generated-gif-size-using-ffmpeg"
+            "root_cause": "用戶回報終端技術障礙: Why can&#39;t I block connections to Google via a HOSTS file?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1135339/why-cant-i-block-connections-to-google-via-a-hosts-file"
         },
-        "SU-1738216": {
+        "SU-341068": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Windows File Explorer Icon is wrong in Task Manager",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1738216/windows-file-explorer-icon-is-wrong-in-task-manager"
+            "root_cause": "用戶回報終端技術障礙: How can I load my last tabs into Chrome using Last Tabs, Last Session files?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/341068/how-can-i-load-my-last-tabs-into-chrome-using-last-tabs-last-session-files"
         },
-        "SU-1942307": {
+        "SU-966951": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Is there a better way of getting my phone to connect slower WiFi devices to my home network?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942307/is-there-a-better-way-of-getting-my-phone-to-connect-slower-wifi-devices-to-my-h"
+            "root_cause": "用戶回報終端技術障礙: Where does Windows 10 keep the welcome images?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/966951/where-does-windows-10-keep-the-welcome-images"
         },
-        "SU-1626322": {
+        "SU-1842476": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Ping failing &quot;Destination Host Unreachable&quot;",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1626322/ping-failing-destination-host-unreachable"
+            "root_cause": "用戶回報終端技術障礙: Why does my PC stay on after Windows shuts down?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1842476/why-does-my-pc-stay-on-after-windows-shuts-down"
         }
     }
 }
