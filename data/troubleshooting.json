@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-19 00:58:46",
+    "updated": "2026-12-19 07:17:49",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1942300": {
+        "SU-1942307": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How can I configure QoS on my Baynet BN-XP1200 router?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942300/how-can-i-configure-qos-on-my-baynet-bn-xp1200-router"
+            "root_cause": "用戶回報終端技術障礙: Is there a better way of getting my phone to connect slower WiFi devices to my home network?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942307/is-there-a-better-way-of-getting-my-phone-to-connect-slower-wifi-devices-to-my-h"
         },
-        "SU-1599715": {
+        "SU-1533714": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why do I seem to be getting a very slow startup on Ubuntu 20? It seems to be stuck around the stage where the Gnome screen appears",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1599715/why-do-i-seem-to-be-getting-a-very-slow-startup-on-ubuntu-20-it-seems-to-be-stu"
+            "root_cause": "用戶回報終端技術障礙: is there any option ntpq for the ntp server connectivity test like ntpdate -d command?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1533714/is-there-any-option-ntpq-for-the-ntp-server-connectivity-test-like-ntpdate-d-co"
         },
-        "SU-341068": {
+        "SU-1942305": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How can I load my last tabs into Chrome using Last Tabs, Last Session files?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/341068/how-can-i-load-my-last-tabs-into-chrome-using-last-tabs-last-session-files"
+            "root_cause": "用戶回報終端技術障礙: How can I get Bluetooth to work on a Dell Precision M4600 running Windows !0?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942305/how-can-i-get-bluetooth-to-work-on-a-dell-precision-m4600-running-windows-0"
         },
-        "SU-633749": {
+        "SU-837531": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Is it possible to monitor CPU Temperature with Windows Performance Monitor?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/633749/is-it-possible-to-monitor-cpu-temperature-with-windows-performance-monitor"
+            "root_cause": "用戶回報終端技術障礙: Is it possible to install Windows on an unsupported filesystem?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/837531/is-it-possible-to-install-windows-on-an-unsupported-filesystem"
         },
-        "SU-1930565": {
+        "SU-1942303": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: What is constantly taking space on my computer?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1930565/what-is-constantly-taking-space-on-my-computer"
+            "root_cause": "用戶回報終端技術障礙: How to allocate specific sector to a file on BTRFS setup?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942303/how-to-allocate-specific-sector-to-a-file-on-btrfs-setup"
         }
     }
 }
