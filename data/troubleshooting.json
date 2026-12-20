@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-20 13:58:57",
+    "updated": "2026-12-20 18:11:53",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
+        "SU-1942151": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: Why can&#39;t I print grayscale on an Officejet Pro 8020?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942151/why-cant-i-print-grayscale-on-an-officejet-pro-8020"
+        },
+        "SU-1839145": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: How to convert heic format to jpeg format",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1839145/how-to-convert-heic-format-to-jpeg-format"
+        },
+        "SU-669079": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: Why does rendering a frame is producing noise from speakers in Windows and Linux?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/669079/why-does-rendering-a-frame-is-producing-noise-from-speakers-in-windows-and-linux"
+        },
+        "SU-516919": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: Can I safely connect a USB 2.0/1.1 internal pin block to a USB 3.0 motherboard header?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/516919/can-i-safely-connect-a-usb-2-0-1-1-internal-pin-block-to-a-usb-3-0-motherboard-h"
+        },
         "SU-30123": {
             "category": "IT Helpdesk / Community Super User",
             "root_cause": "用戶回報終端技術障礙: Terminal with real time dmesg output",
             "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/30123/terminal-with-real-time-dmesg-output"
-        },
-        "SU-1942320": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Will an Intel&#174; Core™ i7-2600 Processor work in a Intel DQ67SW board?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942320/will-an-intel-core-i7-2600-processor-work-in-a-intel-dq67sw-board"
-        },
-        "SU-1450432": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Kill the screen lock and restore X session in XFCE",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1450432/kill-the-screen-lock-and-restore-x-session-in-xfce"
-        },
-        "SU-1640167": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How can I reduce the file size of a video encoded with wmv2 in ffmpeg?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1640167/how-can-i-reduce-the-file-size-of-a-video-encoded-with-wmv2-in-ffmpeg"
-        },
-        "SU-1942332": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Separating SFTP/EDI jobs from a Windows Server ERP host before OS upgrade?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942332/separating-sftp-edi-jobs-from-a-windows-server-erp-host-before-os-upgrade"
         }
     }
 }
