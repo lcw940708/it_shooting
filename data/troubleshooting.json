@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-20 07:27:57",
+    "updated": "2026-12-20 13:58:57",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1942307": {
+        "SU-30123": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Is there a better way of getting my phone to connect slower WiFi devices to my home network?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942307/is-there-a-better-way-of-getting-my-phone-to-connect-slower-wifi-devices-to-my-h"
+            "root_cause": "用戶回報終端技術障礙: Terminal with real time dmesg output",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/30123/terminal-with-real-time-dmesg-output"
         },
         "SU-1942320": {
             "category": "IT Helpdesk / Community Super User",
             "root_cause": "用戶回報終端技術障礙: Will an Intel&#174; Core™ i7-2600 Processor work in a Intel DQ67SW board?",
             "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942320/will-an-intel-core-i7-2600-processor-work-in-a-intel-dq67sw-board"
         },
-        "SU-1451085": {
+        "SU-1450432": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to compress multiple JPEG files simultaneously, using &quot;Send to&quot;?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1451085/how-to-compress-multiple-jpeg-files-simultaneously-using-send-to"
+            "root_cause": "用戶回報終端技術障礙: Kill the screen lock and restore X session in XFCE",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1450432/kill-the-screen-lock-and-restore-x-session-in-xfce"
         },
-        "SU-1934691": {
+        "SU-1640167": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to add black borders with FFmpeg without losing quality?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1934691/how-to-add-black-borders-with-ffmpeg-without-losing-quality"
+            "root_cause": "用戶回報終端技術障礙: How can I reduce the file size of a video encoded with wmv2 in ffmpeg?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1640167/how-can-i-reduce-the-file-size-of-a-video-encoded-with-wmv2-in-ffmpeg"
         },
-        "SU-516919": {
+        "SU-1942332": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Can I safely connect a USB 2.0/1.1 internal pin block to a USB 3.0 motherboard header?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/516919/can-i-safely-connect-a-usb-2-0-1-1-internal-pin-block-to-a-usb-3-0-motherboard-h"
+            "root_cause": "用戶回報終端技術障礙: Separating SFTP/EDI jobs from a Windows Server ERP host before OS upgrade?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942332/separating-sftp-edi-jobs-from-a-windows-server-erp-host-before-os-upgrade"
         }
     }
 }
