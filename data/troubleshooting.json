@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-19 21:03:56",
+    "updated": "2026-12-20 00:19:56",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -24,28 +24,28 @@
         },
         "SU-516919": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Can I safely connect a USB 2.0/1.1 internal pin block to a USB3.0 motherboard header?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/516919/can-i-safely-connect-a-usb-2-0-1-1-internal-pin-block-to-a-usb3-0-motherboard-he"
+            "root_cause": "用戶回報終端技術障礙: Can I safely connect a USB 2.0/1.1 internal pin block to a USB 3.0 motherboard header?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/516919/can-i-safely-connect-a-usb-2-0-1-1-internal-pin-block-to-a-usb-3-0-motherboard-h"
+        },
+        "SU-1451085": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: How to compress multiple .jpg files simultaneously, using &quot;Send to&quot;?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1451085/how-to-compress-multiple-jpg-files-simultaneously-using-send-to"
+        },
+        "SU-1942305": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: How can I get Bluetooth to work on a Dell Precision M4600 running Windows 10?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942305/how-can-i-get-bluetooth-to-work-on-a-dell-precision-m4600-running-windows-10"
+        },
+        "SU-1833023": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: How to correct Hindi text rendering when using FFmpeg?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1833023/how-to-correct-hindi-text-rendering-when-using-ffmpeg"
         },
         "SU-1942320": {
             "category": "IT Helpdesk / Community Super User",
             "root_cause": "用戶回報終端技術障礙: Will a Intel&#174; Core™ i7-2600 Processor work in a Intel DQ67SW board?",
             "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942320/will-a-intel-core-i7-2600-processor-work-in-a-intel-dq67sw-board"
-        },
-        "SU-1937515": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How can I copy a website to local files?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1937515/how-can-i-copy-a-website-to-local-files"
-        },
-        "SU-1942282": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why isn’t my HD61WW motherboard booting in Windows after BIOS update?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942282/why-isn-t-my-hd61ww-motherboard-booting-in-windows-after-bios-update"
-        },
-        "SU-1942232": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to fix when some of my WinKey shortcuts stop working?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942232/how-to-fix-when-some-of-my-winkey-shortcuts-stop-working"
         }
     }
 }
