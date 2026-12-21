@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-21 03:30:30",
+    "updated": "2026-12-21 11:26:01",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1942341": {
+        "SU-1942346": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How do speaker and mic audio quality compare across USB-C, Classic Bluetooth, and Bluetooth LE Audio on Bose QuietComfort Ultra (2nd Gen) with Win 11?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942341/how-do-speaker-and-mic-audio-quality-compare-across-usb-c-classic-bluetooth-an"
+            "root_cause": "用戶回報終端技術障礙: How can I moitor all mount/unmount events (incl. FUSE) in a shell scipt?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942346/how-can-i-moitor-all-mount-unmount-events-incl-fuse-in-a-shell-scipt"
         },
-        "SU-1942191": {
+        "SU-1942345": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why don’t my headphones play specific sounds on my computer only?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942191/why-don-t-my-headphones-play-specific-sounds-on-my-computer-only"
+            "root_cause": "用戶回報終端技術障礙: How can I unlock a Seagate HDD with a forgotten ATA password without losing data?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942345/how-can-i-unlock-a-seagate-hdd-with-a-forgotten-ata-password-without-losing-data"
         },
-        "SU-1942337": {
+        "SU-1942344": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to find out what launches the &quot;Assertion failed!&quot; error popup and how how to fix it?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942337/how-to-find-out-what-launches-the-assertion-failed-error-popup-and-how-how-to"
+            "root_cause": "用戶回報終端技術障礙: Searching for MMC no longer brings up MMC in the start menu",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942344/searching-for-mmc-no-longer-brings-up-mmc-in-the-start-menu"
         },
-        "SU-1598252": {
+        "SU-799282": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to use Utsaah font on Windows 10?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1598252/how-to-use-utsaah-font-on-windows-10"
+            "root_cause": "用戶回報終端技術障礙: Wake-on-lan doesn&#39;t work over the internet",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/799282/wake-on-lan-doesnt-work-over-the-internet"
         },
-        "SU-1797887": {
+        "SU-1415205": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to specify files to filter out in Meld from the command line?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1797887/how-to-specify-files-to-filter-out-in-meld-from-the-command-line"
+            "root_cause": "用戶回報終端技術障礙: How to query current Directory name into a variable for batch files",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1415205/how-to-query-current-directory-name-into-a-variable-for-batch-files"
         }
     }
 }
