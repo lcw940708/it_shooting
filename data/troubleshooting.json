@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-21 11:26:01",
+    "updated": "2026-12-21 20:40:05",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1942346": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How can I moitor all mount/unmount events (incl. FUSE) in a shell scipt?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942346/how-can-i-moitor-all-mount-unmount-events-incl-fuse-in-a-shell-scipt"
-        },
-        "SU-1942345": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How can I unlock a Seagate HDD with a forgotten ATA password without losing data?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942345/how-can-i-unlock-a-seagate-hdd-with-a-forgotten-ata-password-without-losing-data"
-        },
         "SU-1942344": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Searching for MMC no longer brings up MMC in the start menu",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942344/searching-for-mmc-no-longer-brings-up-mmc-in-the-start-menu"
+            "root_cause": "用戶回報終端技術障礙: Why doesn’t searching for MMC bring up MMC in the start menu like it used to?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942344/why-doesn-t-searching-for-mmc-bring-up-mmc-in-the-start-menu-like-it-used-to"
         },
-        "SU-799282": {
+        "SU-1942348": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Wake-on-lan doesn&#39;t work over the internet",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/799282/wake-on-lan-doesnt-work-over-the-internet"
+            "root_cause": "用戶回報終端技術障礙: How to remove a keyboard layout without removing the language?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942348/how-to-remove-a-keyboard-layout-without-removing-the-language"
         },
-        "SU-1415205": {
+        "SU-1634962": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to query current Directory name into a variable for batch files",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1415205/how-to-query-current-directory-name-into-a-variable-for-batch-files"
+            "root_cause": "用戶回報終端技術障礙: Why do I seem to have lost local sticky notes after signing in to my Microsoft account?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1634962/why-do-i-seem-to-have-lost-local-sticky-notes-after-signing-in-to-my-microsoft-a"
+        },
+        "SU-1942346": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: How can I monitor all mount/unmount events (incl. FUSE) in a shell script?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942346/how-can-i-monitor-all-mount-unmount-events-incl-fuse-in-a-shell-script"
+        },
+        "SU-884997": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: My Chrome &quot;jumps&quot; to non-existent HTTPS protocol",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/884997/my-chrome-jumps-to-non-existent-https-protocol"
         }
     }
 }
