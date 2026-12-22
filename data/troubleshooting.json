@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-21 20:40:05",
+    "updated": "2026-12-22 02:58:04",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1942344": {
+        "SU-799282": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why doesn’t searching for MMC bring up MMC in the start menu like it used to?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942344/why-doesn-t-searching-for-mmc-bring-up-mmc-in-the-start-menu-like-it-used-to"
+            "root_cause": "用戶回報終端技術障礙: Why doesn’t Wake-on-LAN (WoL) work over the Internet?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/799282/why-doesn-t-wake-on-lan-wol-work-over-the-internet"
         },
-        "SU-1942348": {
+        "SU-1767839": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to remove a keyboard layout without removing the language?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942348/how-to-remove-a-keyboard-layout-without-removing-the-language"
+            "root_cause": "用戶回報終端技術障礙: Why can I view/read PDF content but can&#39;t extract text?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1767839/why-can-i-view-read-pdf-content-but-cant-extract-text"
         },
-        "SU-1634962": {
+        "SU-1229711": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why do I seem to have lost local sticky notes after signing in to my Microsoft account?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1634962/why-do-i-seem-to-have-lost-local-sticky-notes-after-signing-in-to-my-microsoft-a"
+            "root_cause": "用戶回報終端技術障礙: What PowerShell command can I use to see what Exchange calendars a user has access to?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1229711/what-powershell-command-can-i-use-to-see-what-exchange-calendars-a-user-has-acce"
         },
-        "SU-1942346": {
+        "SU-1199794": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How can I monitor all mount/unmount events (incl. FUSE) in a shell script?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942346/how-can-i-monitor-all-mount-unmount-events-incl-fuse-in-a-shell-script"
+            "root_cause": "用戶回報終端技術障礙: Why am I getting a Black Screen after booting Kali Linux after installation?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1199794/why-am-i-getting-a-black-screen-after-booting-kali-linux-after-installation"
         },
-        "SU-884997": {
+        "SU-1942358": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: My Chrome &quot;jumps&quot; to non-existent HTTPS protocol",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/884997/my-chrome-jumps-to-non-existent-https-protocol"
+            "root_cause": "用戶回報終端技術障礙: How can I fix &quot;Windows setup didn&#39;t finish&quot; in the ChatGPT desktop app on Windows 11?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942358/how-can-i-fix-windows-setup-didnt-finish-in-the-chatgpt-desktop-app-on-window"
         }
     }
 }
