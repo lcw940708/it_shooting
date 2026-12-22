@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-22 10:56:42",
+    "updated": "2026-12-22 18:36:52",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1942303": {
+        "SU-1819753": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to allocate specific sector to a file on BTRFS setup?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942303/how-to-allocate-specific-sector-to-a-file-on-btrfs-setup"
+            "root_cause": "用戶回報終端技術障礙: How to disable Bluetooth in macOS while the computer is asleep (lid is closed)?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1819753/how-to-disable-bluetooth-in-macos-while-the-computer-is-asleep-lid-is-closed"
         },
         "SU-1942365": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: unable / unpermitted to add sox to usr/bin/",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942365/unable-unpermitted-to-add-sox-to-usr-bin"
+            "root_cause": "用戶回報終端技術障礙: Why I am seemingly unable or unpermitted to add sox to /usr/bin/ on macOS?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942365/why-i-am-seemingly-unable-or-unpermitted-to-add-sox-to-usr-bin-on-macos"
         },
-        "SU-1942363": {
+        "SU-1942379": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why does Firefox 153.9.0esr (64-bit) crash opening on opening a tab on one AlmaLinux PC?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942363/why-does-firefox-153-9-0esr-64-bit-crash-opening-on-opening-a-tab-on-one-almal"
+            "root_cause": "用戶回報終端技術障礙: Why isn’t mDNS working on my Pixel 10a and Windows 10 PC why mDNS works on my Windows 11 laptop?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942379/why-isn-t-mdns-working-on-my-pixel-10a-and-windows-10-pc-why-mdns-works-on-my-wi"
         },
-        "SU-1565677": {
+        "SU-1007873": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How: Convert Image Files from Screenshots of a Presentation to PPT - on Windows?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1565677/how-convert-image-files-from-screenshots-of-a-presentation-to-ppt-on-windows"
+            "root_cause": "用戶回報終端技術障礙: Most efficient way to automatically name photos according to a naming convention?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1007873/most-efficient-way-to-automatically-name-photos-according-to-a-naming-convention"
         },
-        "SU-1942337": {
+        "SU-1381058": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to find out what launches the &quot;Assertion failed!&quot; error popup and how how to fix it?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942337/how-to-find-out-what-launches-the-assertion-failed-error-popup-and-how-how-to"
+            "root_cause": "用戶回報終端技術障礙: How to block creation of folder and files in root directory in Windows 10 with GPO?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1381058/how-to-block-creation-of-folder-and-files-in-root-directory-in-windows-10-with-g"
         }
     }
 }
