@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-22 02:58:04",
+    "updated": "2026-12-22 10:56:42",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-799282": {
+        "SU-1942303": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why doesn’t Wake-on-LAN (WoL) work over the Internet?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/799282/why-doesn-t-wake-on-lan-wol-work-over-the-internet"
+            "root_cause": "用戶回報終端技術障礙: How to allocate specific sector to a file on BTRFS setup?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942303/how-to-allocate-specific-sector-to-a-file-on-btrfs-setup"
         },
-        "SU-1767839": {
+        "SU-1942365": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why can I view/read PDF content but can&#39;t extract text?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1767839/why-can-i-view-read-pdf-content-but-cant-extract-text"
+            "root_cause": "用戶回報終端技術障礙: unable / unpermitted to add sox to usr/bin/",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942365/unable-unpermitted-to-add-sox-to-usr-bin"
         },
-        "SU-1229711": {
+        "SU-1942363": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: What PowerShell command can I use to see what Exchange calendars a user has access to?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1229711/what-powershell-command-can-i-use-to-see-what-exchange-calendars-a-user-has-acce"
+            "root_cause": "用戶回報終端技術障礙: Why does Firefox 153.9.0esr (64-bit) crash opening on opening a tab on one AlmaLinux PC?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942363/why-does-firefox-153-9-0esr-64-bit-crash-opening-on-opening-a-tab-on-one-almal"
         },
-        "SU-1199794": {
+        "SU-1565677": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why am I getting a Black Screen after booting Kali Linux after installation?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1199794/why-am-i-getting-a-black-screen-after-booting-kali-linux-after-installation"
+            "root_cause": "用戶回報終端技術障礙: How: Convert Image Files from Screenshots of a Presentation to PPT - on Windows?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1565677/how-convert-image-files-from-screenshots-of-a-presentation-to-ppt-on-windows"
         },
-        "SU-1942358": {
+        "SU-1942337": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How can I fix &quot;Windows setup didn&#39;t finish&quot; in the ChatGPT desktop app on Windows 11?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942358/how-can-i-fix-windows-setup-didnt-finish-in-the-chatgpt-desktop-app-on-window"
+            "root_cause": "用戶回報終端技術障礙: How to find out what launches the &quot;Assertion failed!&quot; error popup and how how to fix it?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942337/how-to-find-out-what-launches-the-assertion-failed-error-popup-and-how-how-to"
         }
     }
 }
