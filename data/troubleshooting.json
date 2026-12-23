@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-23 08:09:29",
+    "updated": "2026-12-23 16:58:09",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-421922": {
+        "SU-1007873": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to know whether an audio file is CBR or VBR?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/421922/how-to-know-whether-an-audio-file-is-cbr-or-vbr"
+            "root_cause": "用戶回報終端技術障礙: Most efficient way to automatically name photos according to a naming convention?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1007873/most-efficient-way-to-automatically-name-photos-according-to-a-naming-convention"
         },
-        "SU-1942374": {
+        "SU-1930797": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How do I remove the &quot;Open in GitHub Copilot&quot; option in GitHub Desktop?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942374/how-do-i-remove-the-open-in-github-copilot-option-in-github-desktop"
+            "root_cause": "用戶回報終端技術障礙: How important is power loss prevention (PLP) in SSDs?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1930797/how-important-is-power-loss-prevention-plp-in-ssds"
         },
-        "SU-1942386": {
+        "SU-1941485": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Best free task/schedule management apps",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942386/best-free-task-schedule-management-apps"
+            "root_cause": "用戶回報終端技術障礙: Windows 11 25H2 update fails to install - Restorations has no effect",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941485/windows-11-25h2-update-fails-to-install-restorations-has-no-effect"
         },
-        "SU-1942365": {
+        "SU-1687600": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why I am seemingly unable or unpermitted to add SoX to /usr/bin/ on macOS?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942365/why-i-am-seemingly-unable-or-unpermitted-to-add-sox-to-usr-bin-on-macos"
+            "root_cause": "用戶回報終端技術障礙: Is it possible to make the mouse in Windows click on the down press without the release?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1687600/is-it-possible-to-make-the-mouse-in-windows-click-on-the-down-press-without-the"
         },
-        "SU-776012": {
+        "SU-1942393": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Is there an equivalent of ZFS for Windows?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/776012/is-there-an-equivalent-of-zfs-for-windows"
+            "root_cause": "用戶回報終端技術障礙: Internet speed drops to ~1 MB/s on both Wi-Fi and Ethernet ~15 seconds after launching any game on a Lenovo Legion laptop",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942393/internet-speed-drops-to-1-mb-s-on-both-wi-fi-and-ethernet-15-seconds-after-lau"
         }
     }
 }
