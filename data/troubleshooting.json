@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-23 00:05:34",
+    "updated": "2026-12-23 08:09:29",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1942379": {
+        "SU-421922": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why isn’t mDNS working on my Pixel 10a and Windows 10 PC why mDNS works on my Windows 11 laptop?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942379/why-isn-t-mdns-working-on-my-pixel-10a-and-windows-10-pc-why-mdns-works-on-my-wi"
+            "root_cause": "用戶回報終端技術障礙: How to know whether an audio file is CBR or VBR?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/421922/how-to-know-whether-an-audio-file-is-cbr-or-vbr"
         },
-        "SU-583491": {
+        "SU-1942374": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to get the page and paragraph number for all comments and tracked changes?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/583491/how-to-get-the-page-and-paragraph-number-for-all-comments-and-tracked-changes"
+            "root_cause": "用戶回報終端技術障礙: How do I remove the &quot;Open in GitHub Copilot&quot; option in GitHub Desktop?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942374/how-do-i-remove-the-open-in-github-copilot-option-in-github-desktop"
         },
-        "SU-1819753": {
+        "SU-1942386": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to disable Bluetooth in macOS while the computer is asleep (lid is closed)?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1819753/how-to-disable-bluetooth-in-macos-while-the-computer-is-asleep-lid-is-closed"
+            "root_cause": "用戶回報終端技術障礙: Best free task/schedule management apps",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942386/best-free-task-schedule-management-apps"
         },
         "SU-1942365": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why I am seemingly unable or unpermitted to add sox to /usr/bin/ on macOS?",
+            "root_cause": "用戶回報終端技術障礙: Why I am seemingly unable or unpermitted to add SoX to /usr/bin/ on macOS?",
             "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942365/why-i-am-seemingly-unable-or-unpermitted-to-add-sox-to-usr-bin-on-macos"
         },
-        "SU-1007873": {
+        "SU-776012": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Most efficient way to automatically name photos according to a naming convention?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1007873/most-efficient-way-to-automatically-name-photos-according-to-a-naming-convention"
+            "root_cause": "用戶回報終端技術障礙: Is there an equivalent of ZFS for Windows?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/776012/is-there-an-equivalent-of-zfs-for-windows"
         }
     }
 }
