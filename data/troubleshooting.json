@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-23 16:58:09",
+    "updated": "2026-12-23 22:28:28",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1007873": {
+        "SU-1741721": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Most efficient way to automatically name photos according to a naming convention?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1007873/most-efficient-way-to-automatically-name-photos-according-to-a-naming-convention"
+            "root_cause": "用戶回報終端技術障礙: Why does Windows 11 Notepad Word Wrap even when the setting is off (and how to fix)?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1741721/why-does-windows-11-notepad-word-wrap-even-when-the-setting-is-off-and-how-to-f"
         },
-        "SU-1930797": {
+        "SU-1942251": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How important is power loss prevention (PLP) in SSDs?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1930797/how-important-is-power-loss-prevention-plp-in-ssds"
+            "root_cause": "用戶回報終端技術障礙: How to make macOS think it is opening a program for the first time ever?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942251/how-to-make-macos-think-it-is-opening-a-program-for-the-first-time-ever"
         },
-        "SU-1941485": {
+        "SU-1773094": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Windows 11 25H2 update fails to install - Restorations has no effect",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941485/windows-11-25h2-update-fails-to-install-restorations-has-no-effect"
+            "root_cause": "用戶回報終端技術障礙: Why do .local domains stop working in Windows 10 about 2-5 minutes after reboot?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1773094/why-do-local-domains-stop-working-in-windows-10-about-2-5-minutes-after-reboot"
         },
-        "SU-1687600": {
+        "SU-1942379": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Is it possible to make the mouse in Windows click on the down press without the release?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1687600/is-it-possible-to-make-the-mouse-in-windows-click-on-the-down-press-without-the"
+            "root_cause": "用戶回報終端技術障礙: Why isn’t mDNS working on my Pixel 10a and Windows 10 PC, but mDNS works on my Windows 11 laptop?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942379/why-isn-t-mdns-working-on-my-pixel-10a-and-windows-10-pc-but-mdns-works-on-my-w"
         },
-        "SU-1942393": {
+        "SU-1942401": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Internet speed drops to ~1 MB/s on both Wi-Fi and Ethernet ~15 seconds after launching any game on a Lenovo Legion laptop",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942393/internet-speed-drops-to-1-mb-s-on-both-wi-fi-and-ethernet-15-seconds-after-lau"
+            "root_cause": "用戶回報終端技術障礙: Failed to save file in VS Code: content is newer and backup save error",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942401/failed-to-save-file-in-vs-code-content-is-newer-and-backup-save-error"
         }
     }
 }
