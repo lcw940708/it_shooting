@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-22 18:36:52",
+    "updated": "2026-12-23 00:05:34",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,6 +22,16 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
+        "SU-1942379": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: Why isn’t mDNS working on my Pixel 10a and Windows 10 PC why mDNS works on my Windows 11 laptop?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942379/why-isn-t-mdns-working-on-my-pixel-10a-and-windows-10-pc-why-mdns-works-on-my-wi"
+        },
+        "SU-583491": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: How to get the page and paragraph number for all comments and tracked changes?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/583491/how-to-get-the-page-and-paragraph-number-for-all-comments-and-tracked-changes"
+        },
         "SU-1819753": {
             "category": "IT Helpdesk / Community Super User",
             "root_cause": "用戶回報終端技術障礙: How to disable Bluetooth in macOS while the computer is asleep (lid is closed)?",
@@ -32,20 +42,10 @@
             "root_cause": "用戶回報終端技術障礙: Why I am seemingly unable or unpermitted to add sox to /usr/bin/ on macOS?",
             "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942365/why-i-am-seemingly-unable-or-unpermitted-to-add-sox-to-usr-bin-on-macos"
         },
-        "SU-1942379": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why isn’t mDNS working on my Pixel 10a and Windows 10 PC why mDNS works on my Windows 11 laptop?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942379/why-isn-t-mdns-working-on-my-pixel-10a-and-windows-10-pc-why-mdns-works-on-my-wi"
-        },
         "SU-1007873": {
             "category": "IT Helpdesk / Community Super User",
             "root_cause": "用戶回報終端技術障礙: Most efficient way to automatically name photos according to a naming convention?",
             "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1007873/most-efficient-way-to-automatically-name-photos-according-to-a-naming-convention"
-        },
-        "SU-1381058": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to block creation of folder and files in root directory in Windows 10 with GPO?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1381058/how-to-block-creation-of-folder-and-files-in-root-directory-in-windows-10-with-g"
         }
     }
 }
