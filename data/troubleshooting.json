@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-24 19:44:20",
+    "updated": "2026-12-24 23:51:49",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,6 +22,16 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
+        "SU-1387921": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: What’s the command line equivalent of strace on Windows?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1387921/what-s-the-command-line-equivalent-of-strace-on-windows"
+        },
+        "SU-1942404": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: Is it possible to create a small module running a secure OS that can be plugged into a Windows XP PC to allow safe connection to the Internet?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942404/is-it-possible-to-create-a-small-module-running-a-secure-os-that-can-be-plugged"
+        },
         "SU-1794254": {
             "category": "IT Helpdesk / Community Super User",
             "root_cause": "用戶回報終端技術障礙: Why is the System Tray not opening after a Windows 11 update?",
@@ -32,20 +42,10 @@
             "root_cause": "用戶回報終端技術障礙: How can I uninstall CloudPanel from Ubuntu 24.04?",
             "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942409/how-can-i-uninstall-cloudpanel-from-ubuntu-24-04"
         },
-        "SU-1387921": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: What’s the command line equivalent of strace on Windows?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1387921/what-s-the-command-line-equivalent-of-strace-on-windows"
-        },
         "SU-1942411": {
             "category": "IT Helpdesk / Community Super User",
             "root_cause": "用戶回報終端技術障礙: Why does Wake-on-LAN work from S3 but not from S5 (soft off) on an Intel DH55HC?",
             "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942411/why-does-wake-on-lan-work-from-s3-but-not-from-s5-soft-off-on-an-intel-dh55hc"
-        },
-        "SU-1942225": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why doesn&#39;t curl need BBR congestion control to download fast while iperf3/ssh/rsync/firefox/... does?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942225/why-doesnt-curl-need-bbr-congestion-control-to-download-fast-while-iperf3-ssh-r"
         }
     }
 }
