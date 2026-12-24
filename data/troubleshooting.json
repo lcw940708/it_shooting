@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-23 22:28:28",
+    "updated": "2026-12-24 04:28:37",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
+        "SU-884376": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: How do I print the line only with the last occurrence of a regex?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/884376/how-do-i-print-the-line-only-with-the-last-occurrence-of-a-regex"
+        },
+        "SU-1942404": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: Is it possible to create a small module running a secure OS that can be plugged into a Windows XP PC to allow safe connection to the Internet?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942404/is-it-possible-to-create-a-small-module-running-a-secure-os-that-can-be-plugged"
+        },
+        "SU-1942405": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: Looking for a HTTP to SFTP gateway",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942405/looking-for-a-http-to-sftp-gateway"
+        },
+        "SU-1942363": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: Why does Firefox 153.9.0esr (64-bit) crash opening on opening a tab on one AlmaLinux PC?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942363/why-does-firefox-153-9-0esr-64-bit-crash-opening-on-opening-a-tab-on-one-almal"
+        },
         "SU-1741721": {
             "category": "IT Helpdesk / Community Super User",
             "root_cause": "用戶回報終端技術障礙: Why does Windows 11 Notepad Word Wrap even when the setting is off (and how to fix)?",
             "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1741721/why-does-windows-11-notepad-word-wrap-even-when-the-setting-is-off-and-how-to-f"
-        },
-        "SU-1942251": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to make macOS think it is opening a program for the first time ever?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942251/how-to-make-macos-think-it-is-opening-a-program-for-the-first-time-ever"
-        },
-        "SU-1773094": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why do .local domains stop working in Windows 10 about 2-5 minutes after reboot?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1773094/why-do-local-domains-stop-working-in-windows-10-about-2-5-minutes-after-reboot"
-        },
-        "SU-1942379": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why isn’t mDNS working on my Pixel 10a and Windows 10 PC, but mDNS works on my Windows 11 laptop?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942379/why-isn-t-mdns-working-on-my-pixel-10a-and-windows-10-pc-but-mdns-works-on-my-w"
-        },
-        "SU-1942401": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Failed to save file in VS Code: content is newer and backup save error",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942401/failed-to-save-file-in-vs-code-content-is-newer-and-backup-save-error"
         }
     }
 }
