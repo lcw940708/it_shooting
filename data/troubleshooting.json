@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-24 04:28:37",
+    "updated": "2026-12-24 13:02:39",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-884376": {
+        "SU-1539638": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How do I print the line only with the last occurrence of a regex?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/884376/how-do-i-print-the-line-only-with-the-last-occurrence-of-a-regex"
+            "root_cause": "用戶回報終端技術障礙: MBR and GPT Partition style",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1539638/mbr-and-gpt-partition-style"
         },
-        "SU-1942404": {
+        "SU-1942303": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Is it possible to create a small module running a secure OS that can be plugged into a Windows XP PC to allow safe connection to the Internet?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942404/is-it-possible-to-create-a-small-module-running-a-secure-os-that-can-be-plugged"
+            "root_cause": "用戶回報終端技術障礙: How to allocate specific sector to a file on BTRFS setup?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942303/how-to-allocate-specific-sector-to-a-file-on-btrfs-setup"
         },
-        "SU-1942405": {
+        "SU-1942409": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Looking for a HTTP to SFTP gateway",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942405/looking-for-a-http-to-sftp-gateway"
+            "root_cause": "用戶回報終端技術障礙: How to uninstall cloudpanel from ubuntu 24.04",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942409/how-to-uninstall-cloudpanel-from-ubuntu-24-04"
         },
-        "SU-1942363": {
+        "SU-1782162": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why does Firefox 153.9.0esr (64-bit) crash opening on opening a tab on one AlmaLinux PC?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942363/why-does-firefox-153-9-0esr-64-bit-crash-opening-on-opening-a-tab-on-one-almal"
+            "root_cause": "用戶回報終端技術障礙: How can I fix these APT repository errors?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1782162/how-can-i-fix-these-apt-repository-errors"
         },
-        "SU-1741721": {
+        "SU-1773094": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why does Windows 11 Notepad Word Wrap even when the setting is off (and how to fix)?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1741721/why-does-windows-11-notepad-word-wrap-even-when-the-setting-is-off-and-how-to-f"
+            "root_cause": "用戶回報終端技術障礙: Why do .local domains stop working in Windows 10 about 2-5 minutes after reboot?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1773094/why-do-local-domains-stop-working-in-windows-10-about-2-5-minutes-after-reboot"
         }
     }
 }
