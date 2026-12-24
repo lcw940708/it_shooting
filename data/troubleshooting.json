@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-24 13:02:39",
+    "updated": "2026-12-24 19:44:20",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1539638": {
+        "SU-1794254": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: MBR and GPT Partition style",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1539638/mbr-and-gpt-partition-style"
-        },
-        "SU-1942303": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to allocate specific sector to a file on BTRFS setup?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942303/how-to-allocate-specific-sector-to-a-file-on-btrfs-setup"
+            "root_cause": "用戶回報終端技術障礙: Why is the System Tray not opening after a Windows 11 update?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1794254/why-is-the-system-tray-not-opening-after-a-windows-11-update"
         },
         "SU-1942409": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to uninstall cloudpanel from ubuntu 24.04",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942409/how-to-uninstall-cloudpanel-from-ubuntu-24-04"
+            "root_cause": "用戶回報終端技術障礙: How can I uninstall CloudPanel from Ubuntu 24.04?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942409/how-can-i-uninstall-cloudpanel-from-ubuntu-24-04"
         },
-        "SU-1782162": {
+        "SU-1387921": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How can I fix these APT repository errors?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1782162/how-can-i-fix-these-apt-repository-errors"
+            "root_cause": "用戶回報終端技術障礙: What’s the command line equivalent of strace on Windows?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1387921/what-s-the-command-line-equivalent-of-strace-on-windows"
         },
-        "SU-1773094": {
+        "SU-1942411": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why do .local domains stop working in Windows 10 about 2-5 minutes after reboot?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1773094/why-do-local-domains-stop-working-in-windows-10-about-2-5-minutes-after-reboot"
+            "root_cause": "用戶回報終端技術障礙: Why does Wake-on-LAN work from S3 but not from S5 (soft off) on an Intel DH55HC?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942411/why-does-wake-on-lan-work-from-s3-but-not-from-s5-soft-off-on-an-intel-dh55hc"
+        },
+        "SU-1942225": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: Why doesn&#39;t curl need BBR congestion control to download fast while iperf3/ssh/rsync/firefox/... does?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942225/why-doesnt-curl-need-bbr-congestion-control-to-download-fast-while-iperf3-ssh-r"
         }
     }
 }
