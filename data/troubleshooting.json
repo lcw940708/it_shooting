@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-24 23:51:49",
+    "updated": "2026-12-25 04:07:49",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1387921": {
+        "SU-564592": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: What’s the command line equivalent of strace on Windows?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1387921/what-s-the-command-line-equivalent-of-strace-on-windows"
+            "root_cause": "用戶回報終端技術障礙: Remote Desktop cannot connect to the remote windows 8 computer from windows 7",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/564592/remote-desktop-cannot-connect-to-the-remote-windows-8-computer-from-windows-7"
         },
-        "SU-1942404": {
+        "SU-529149": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Is it possible to create a small module running a secure OS that can be plugged into a Windows XP PC to allow safe connection to the Internet?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942404/is-it-possible-to-create-a-small-module-running-a-secure-os-that-can-be-plugged"
+            "root_cause": "用戶回報終端技術障礙: How to compact VirtualBox&#39;s VDI file size?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/529149/how-to-compact-virtualboxs-vdi-file-size"
         },
-        "SU-1794254": {
+        "SU-1942429": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why is the System Tray not opening after a Windows 11 update?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1794254/why-is-the-system-tray-not-opening-after-a-windows-11-update"
+            "root_cause": "用戶回報終端技術障礙: How do I ignore a device with udev if it doesn&#39;t have IDs?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942429/how-do-i-ignore-a-device-with-udev-if-it-doesnt-have-ids"
         },
-        "SU-1942409": {
+        "SU-1942303": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How can I uninstall CloudPanel from Ubuntu 24.04?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942409/how-can-i-uninstall-cloudpanel-from-ubuntu-24-04"
+            "root_cause": "用戶回報終端技術障礙: How to allocate specific sector to a file on BTRFS setup?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942303/how-to-allocate-specific-sector-to-a-file-on-btrfs-setup"
         },
-        "SU-1942411": {
+        "SU-1942427": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why does Wake-on-LAN work from S3 but not from S5 (soft off) on an Intel DH55HC?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942411/why-does-wake-on-lan-work-from-s3-but-not-from-s5-soft-off-on-an-intel-dh55hc"
+            "root_cause": "用戶回報終端技術障礙: How to remove the BIOS password on a Lenovo T14?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942427/how-to-remove-the-bios-password-on-a-lenovo-t14"
         }
     }
 }
