@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-25 04:07:49",
+    "updated": "2026-12-25 12:54:50",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-564592": {
+        "SU-1894445": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Remote Desktop cannot connect to the remote windows 8 computer from windows 7",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/564592/remote-desktop-cannot-connect-to-the-remote-windows-8-computer-from-windows-7"
+            "root_cause": "用戶回報終端技術障礙: Is there a Windows 10 (64bit) command line to get font name and version number from uninstalled font files?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1894445/is-there-a-windows-10-64bit-command-line-to-get-font-name-and-version-number-f"
         },
-        "SU-529149": {
+        "SU-1942426": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to compact VirtualBox&#39;s VDI file size?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/529149/how-to-compact-virtualboxs-vdi-file-size"
+            "root_cause": "用戶回報終端技術障礙: Why can&#39;t I check activation status in safe mode?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942426/why-cant-i-check-activation-status-in-safe-mode"
         },
-        "SU-1942429": {
+        "SU-1938168": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How do I ignore a device with udev if it doesn&#39;t have IDs?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942429/how-do-i-ignore-a-device-with-udev-if-it-doesnt-have-ids"
+            "root_cause": "用戶回報終端技術障礙: Error 0x0000709 when connecting to a shared printer in Windows 11",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1938168/error-0x0000709-when-connecting-to-a-shared-printer-in-windows-11"
         },
-        "SU-1942303": {
+        "SU-1248100": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to allocate specific sector to a file on BTRFS setup?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942303/how-to-allocate-specific-sector-to-a-file-on-btrfs-setup"
+            "root_cause": "用戶回報終端技術障礙: How to set permissions for an application in Linux?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1248100/how-to-set-permissions-for-an-application-in-linux"
         },
-        "SU-1942427": {
+        "SU-466273": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to remove the BIOS password on a Lenovo T14?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942427/how-to-remove-the-bios-password-on-a-lenovo-t14"
+            "root_cause": "用戶回報終端技術障礙: Is there any way to import utf-8 characters into Outlook contacts?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/466273/is-there-any-way-to-import-utf-8-characters-into-outlook-contacts"
         }
     }
 }
