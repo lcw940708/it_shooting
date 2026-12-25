@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-25 12:54:50",
+    "updated": "2026-12-25 19:31:02",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,6 +22,16 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
+        "SU-447150": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: Is it possible to test an UPS battery without having the UPS nearby?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/447150/is-it-possible-to-test-an-ups-battery-without-having-the-ups-nearby"
+        },
+        "SU-1942435": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: How do I stop a web instance from opening another version of itself?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942435/how-do-i-stop-a-web-instance-from-opening-another-version-of-itself"
+        },
         "SU-1894445": {
             "category": "IT Helpdesk / Community Super User",
             "root_cause": "用戶回報終端技術障礙: Is there a Windows 10 (64bit) command line to get font name and version number from uninstalled font files?",
@@ -36,16 +46,6 @@
             "category": "IT Helpdesk / Community Super User",
             "root_cause": "用戶回報終端技術障礙: Error 0x0000709 when connecting to a shared printer in Windows 11",
             "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1938168/error-0x0000709-when-connecting-to-a-shared-printer-in-windows-11"
-        },
-        "SU-1248100": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to set permissions for an application in Linux?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1248100/how-to-set-permissions-for-an-application-in-linux"
-        },
-        "SU-466273": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Is there any way to import utf-8 characters into Outlook contacts?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/466273/is-there-any-way-to-import-utf-8-characters-into-outlook-contacts"
         }
     }
 }
