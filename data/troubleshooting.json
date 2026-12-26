@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-26 04:05:24",
+    "updated": "2026-12-26 12:14:14",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1942436": {
+        "SU-1942442": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: On Windows 8.1 if I trash a folder and the NTFS parent filesystem also contains another with same name different case does it still go to Recycle Bin?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942436/on-windows-8-1-if-i-trash-a-folder-and-the-ntfs-parent-filesystem-also-contains"
-        },
-        "SU-1942438": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Allow KDE clipboard to store everything",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942438/allow-kde-clipboard-to-store-everything"
-        },
-        "SU-1942437": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to copy a message containing a session reference in the GitHub Copilot desktop app without losing the session link?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942437/how-to-copy-a-message-containing-a-session-reference-in-the-github-copilot-deskt"
-        },
-        "SU-447150": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Is it possible to test an UPS battery without having the UPS nearby?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/447150/is-it-possible-to-test-an-ups-battery-without-having-the-ups-nearby"
+            "root_cause": "用戶回報終端技術障礙: This paper claims that, in smaller VPN networks, the client uses DNS to get its own private IP address inside the VPN. This must be an error, right?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942442/this-paper-claims-that-in-smaller-vpn-networks-the-client-uses-dns-to-get-its"
         },
         "SU-1942435": {
             "category": "IT Helpdesk / Community Super User",
             "root_cause": "用戶回報終端技術障礙: How do I stop a web instance from opening another version of itself?",
             "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942435/how-do-i-stop-a-web-instance-from-opening-another-version-of-itself"
+        },
+        "SU-1942436": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: On Windows 8.1 if I trash a folder and the NTFS parent filesystem also contains another with same name different case does it still go to Recycle Bin?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942436/on-windows-8-1-if-i-trash-a-folder-and-the-ntfs-parent-filesystem-also-contains"
+        },
+        "SU-1942374": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: How do I remove the &quot;Open in GitHub Copilot&quot; option in GitHub Desktop?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942374/how-do-i-remove-the-open-in-github-copilot-option-in-github-desktop"
+        },
+        "SU-1942411": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: Why does Wake-on-LAN work from S3 but not from S5 (soft off) on an Intel DH55HC?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942411/why-does-wake-on-lan-work-from-s3-but-not-from-s5-soft-off-on-an-intel-dh55hc"
         }
     }
 }
