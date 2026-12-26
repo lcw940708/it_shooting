@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-26 12:14:14",
+    "updated": "2026-12-26 18:34:44",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1942442": {
+        "SU-1092418": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: This paper claims that, in smaller VPN networks, the client uses DNS to get its own private IP address inside the VPN. This must be an error, right?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942442/this-paper-claims-that-in-smaller-vpn-networks-the-client-uses-dns-to-get-its"
+            "root_cause": "用戶回報終端技術障礙: How do I properly open a port on my system or firewall to allow port 1433 for SQL?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1092418/how-do-i-properly-open-a-port-on-my-system-or-firewall-to-allow-port-1433-for-sq"
         },
-        "SU-1942435": {
+        "SU-1942279": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How do I stop a web instance from opening another version of itself?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942435/how-do-i-stop-a-web-instance-from-opening-another-version-of-itself"
+            "root_cause": "用戶回報終端技術障礙: mDNS .local address intermittently fails to resolve on Windows",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942279/mdns-local-address-intermittently-fails-to-resolve-on-windows"
         },
-        "SU-1942436": {
+        "SU-585847": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: On Windows 8.1 if I trash a folder and the NTFS parent filesystem also contains another with same name different case does it still go to Recycle Bin?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942436/on-windows-8-1-if-i-trash-a-folder-and-the-ntfs-parent-filesystem-also-contains"
+            "root_cause": "用戶回報終端技術障礙: How do I set Vim mapleader to &lt;Tab&gt;?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/585847/how-do-i-set-vim-mapleader-to-tab"
         },
-        "SU-1942374": {
+        "SU-1620949": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How do I remove the &quot;Open in GitHub Copilot&quot; option in GitHub Desktop?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942374/how-do-i-remove-the-open-in-github-copilot-option-in-github-desktop"
+            "root_cause": "用戶回報終端技術障礙: How to automatically remove dead package repositories in Debian?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1620949/how-to-automatically-remove-dead-package-repositories-in-debian"
         },
-        "SU-1942411": {
+        "SU-1942445": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why does Wake-on-LAN work from S3 but not from S5 (soft off) on an Intel DH55HC?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942411/why-does-wake-on-lan-work-from-s3-but-not-from-s5-soft-off-on-an-intel-dh55hc"
+            "root_cause": "用戶回報終端技術障礙: pfSense trying to implement two factor authentication for web gui via radius3 package on same box",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942445/pfsense-trying-to-implement-two-factor-authentication-for-web-gui-via-radius3-pa"
         }
     }
 }
