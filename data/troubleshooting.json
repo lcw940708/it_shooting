@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-26 23:17:14",
+    "updated": "2026-12-27 03:47:49",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
+        "SU-1767108": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: Why am I having problems sharing an Excel sheets? Can sheets be shared with only the the data values?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1767108/why-am-i-having-problems-sharing-an-excel-sheets-can-sheets-be-shared-with-only"
+        },
+        "SU-1942445": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: How to set up a pfSense device while trying to implement two-factor authentication for web GUI via Radius3 package on same box?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942445/how-to-set-up-a-pfsense-device-while-trying-to-implement-two-factor-authenticati"
+        },
+        "SU-1942451": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: How to open an OLE object in LibreOffice Draw instead of LibreOffice Writer?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942451/how-to-open-an-ole-object-in-libreoffice-draw-instead-of-libreoffice-writer"
+        },
+        "SU-1942279": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: Why does an mDNS .local address intermittently fail to resolve on Windows 11?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942279/why-does-an-mdns-local-address-intermittently-fail-to-resolve-on-windows-11"
+        },
         "SU-1942450": {
             "category": "IT Helpdesk / Community Super User",
             "root_cause": "用戶回報終端技術障礙: Why am I unable to execute Vundle during a Docker build?",
             "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942450/why-am-i-unable-to-execute-vundle-during-a-docker-build"
-        },
-        "SU-1092418": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How do I properly open a port on my system or firewall to allow port 1433 for SQL?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1092418/how-do-i-properly-open-a-port-on-my-system-or-firewall-to-allow-port-1433-for-sq"
-        },
-        "SU-1942279": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: mDNS .local address intermittently fails to resolve on Windows",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942279/mdns-local-address-intermittently-fails-to-resolve-on-windows"
-        },
-        "SU-585847": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How do I set Vim mapleader to &lt;Tab&gt;?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/585847/how-do-i-set-vim-mapleader-to-tab"
-        },
-        "SU-1620949": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to automatically remove dead package repositories in Debian?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1620949/how-to-automatically-remove-dead-package-repositories-in-debian"
         }
     }
 }
