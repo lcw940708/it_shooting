@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-27 17:41:18",
+    "updated": "2026-12-27 21:45:54",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -24,8 +24,8 @@
         },
         "SU-915232": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Compare two sheets in Excel and extract the differences to other third sheet",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/915232/compare-two-sheets-in-excel-and-extract-the-differences-to-other-third-sheet"
+            "root_cause": "用戶回報終端技術障礙: How to compare two sheets in Excel and extract the differences to other third sheet?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/915232/how-to-compare-two-sheets-in-excel-and-extract-the-differences-to-other-third-sh"
         },
         "SU-1942461": {
             "category": "IT Helpdesk / Community Super User",
