@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-27 10:53:38",
+    "updated": "2026-12-27 17:41:18",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1709846": {
+        "SU-915232": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to share YouTube video and audio on Google Meet",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1709846/how-to-share-youtube-video-and-audio-on-google-meet"
+            "root_cause": "用戶回報終端技術障礙: Compare two sheets in Excel and extract the differences to other third sheet",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/915232/compare-two-sheets-in-excel-and-extract-the-differences-to-other-third-sheet"
         },
-        "SU-1942348": {
+        "SU-1942461": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to remove a keyboard layout without removing the language?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942348/how-to-remove-a-keyboard-layout-without-removing-the-language"
+            "root_cause": "用戶回報終端技術障礙: Ubuntu laptop won&#39;t detect external monitors",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942461/ubuntu-laptop-wont-detect-external-monitors"
         },
-        "SU-1942443": {
+        "SU-1942462": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How does “readcd -clone” result in less error correction for an audio CD?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942443/how-does-readcd-clone-result-in-less-error-correction-for-an-audio-cd"
+            "root_cause": "用戶回報終端技術障礙: Cannot access admin panel on pocket Wi-Fi; getting ERR_CONNECTION_ABORTED and 10.50.92.78 gateway",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942462/cannot-access-admin-panel-on-pocket-wi-fi-getting-err-connection-aborted-and-10"
         },
-        "SU-1767108": {
+        "SU-1620949": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why am I having problems sharing an Excel sheets? Can sheets be shared with only the the data values?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1767108/why-am-i-having-problems-sharing-an-excel-sheets-can-sheets-be-shared-with-only"
+            "root_cause": "用戶回報終端技術障礙: How to automatically remove dead package repositories in Debian?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1620949/how-to-automatically-remove-dead-package-repositories-in-debian"
         },
-        "SU-1942445": {
+        "SU-585847": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to set up a pfSense device while trying to implement two-factor authentication for web GUI via Radius3 package on same box?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942445/how-to-set-up-a-pfsense-device-while-trying-to-implement-two-factor-authenticati"
+            "root_cause": "用戶回報終端技術障礙: How do I set Vim mapleader to &lt;Tab&gt;?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/585847/how-do-i-set-vim-mapleader-to-tab"
         }
     }
 }
