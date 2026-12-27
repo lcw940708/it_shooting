@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-27 03:47:49",
+    "updated": "2026-12-27 10:53:38",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,6 +22,21 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
+        "SU-1709846": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: How to share YouTube video and audio on Google Meet",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1709846/how-to-share-youtube-video-and-audio-on-google-meet"
+        },
+        "SU-1942348": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: How to remove a keyboard layout without removing the language?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942348/how-to-remove-a-keyboard-layout-without-removing-the-language"
+        },
+        "SU-1942443": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: How does “readcd -clone” result in less error correction for an audio CD?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942443/how-does-readcd-clone-result-in-less-error-correction-for-an-audio-cd"
+        },
         "SU-1767108": {
             "category": "IT Helpdesk / Community Super User",
             "root_cause": "用戶回報終端技術障礙: Why am I having problems sharing an Excel sheets? Can sheets be shared with only the the data values?",
@@ -31,21 +46,6 @@
             "category": "IT Helpdesk / Community Super User",
             "root_cause": "用戶回報終端技術障礙: How to set up a pfSense device while trying to implement two-factor authentication for web GUI via Radius3 package on same box?",
             "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942445/how-to-set-up-a-pfsense-device-while-trying-to-implement-two-factor-authenticati"
-        },
-        "SU-1942451": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to open an OLE object in LibreOffice Draw instead of LibreOffice Writer?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942451/how-to-open-an-ole-object-in-libreoffice-draw-instead-of-libreoffice-writer"
-        },
-        "SU-1942279": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why does an mDNS .local address intermittently fail to resolve on Windows 11?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942279/why-does-an-mdns-local-address-intermittently-fail-to-resolve-on-windows-11"
-        },
-        "SU-1942450": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why am I unable to execute Vundle during a Docker build?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942450/why-am-i-unable-to-execute-vundle-during-a-docker-build"
         }
     }
 }
