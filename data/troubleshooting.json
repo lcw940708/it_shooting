@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-28 09:09:38",
+    "updated": "2026-12-28 20:31:05",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-86340": {
+        "SU-1174209": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Linux command to repeat a string n times",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/86340/linux-command-to-repeat-a-string-n-times"
+            "root_cause": "用戶回報終端技術障礙: How can I select text the Terminal way while inside Vim?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1174209/how-can-i-select-text-the-terminal-way-while-inside-vim"
         },
-        "SU-1685845": {
+        "SU-1942478": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to move the current window to another desktop in Windows 11 using shortcut keys?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1685845/how-to-move-the-current-window-to-another-desktop-in-windows-11-using-shortcut-k"
-        },
-        "SU-1942462": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why can’t I access the admin panel on pocket a Wi-Fi device? Getting ERR_CONNECTION_ABORTED and 10.50.92.78 gateway",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942462/why-can-t-i-access-the-admin-panel-on-pocket-a-wi-fi-device-getting-err-connect"
+            "root_cause": "用戶回報終端技術障礙: Why are all binutils binaries on my setup loading the wrong version of the shared library libbfd?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942478/why-are-all-binutils-binaries-on-my-setup-loading-the-wrong-version-of-the-share"
         },
         "SU-1942461": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why can’t my Ubuntu 26.04 laptop detect external monitors?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942461/why-can-t-my-ubuntu-26-04-laptop-detect-external-monitors"
+            "root_cause": "用戶回報終端技術障礙: Why can’t my Lenovo laptop detect external monitors?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942461/why-can-t-my-lenovo-laptop-detect-external-monitors"
         },
-        "SU-915232": {
+        "SU-1942468": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to compare two sheets in Excel and extract the differences to another, third sheet?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/915232/how-to-compare-two-sheets-in-excel-and-extract-the-differences-to-another-third"
+            "root_cause": "用戶回報終端技術障礙: Why is my Windows ping command not reporting a loss of pings?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942468/why-is-my-windows-ping-command-not-reporting-a-loss-of-pings"
+        },
+        "SU-564229": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: How to sync Gmail IMAP subfolders for Outlook 2013?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/564229/how-to-sync-gmail-imap-subfolders-for-outlook-2013"
         }
     }
 }
