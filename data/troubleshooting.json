@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-28 20:31:05",
+    "updated": "2026-12-29 04:05:47",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1174209": {
+        "SU-1675966": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How can I select text the Terminal way while inside Vim?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1174209/how-can-i-select-text-the-terminal-way-while-inside-vim"
+            "root_cause": "用戶回報終端技術障礙: How to save a webpage as PDF exactly as it looks on web browser (no need for selectable text)",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1675966/how-to-save-a-webpage-as-pdf-exactly-as-it-looks-on-web-browser-no-need-for-sel"
         },
-        "SU-1942478": {
+        "SU-1940497": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why are all binutils binaries on my setup loading the wrong version of the shared library libbfd?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942478/why-are-all-binutils-binaries-on-my-setup-loading-the-wrong-version-of-the-share"
+            "root_cause": "用戶回報終端技術障礙: Chrome DevTools &quot;Capture full size screenshot&quot; puts the sticky header in the middle of the image",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1940497/chrome-devtools-capture-full-size-screenshot-puts-the-sticky-header-in-the-mid"
         },
-        "SU-1942461": {
+        "SU-313926": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why can’t my Lenovo laptop detect external monitors?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942461/why-can-t-my-lenovo-laptop-detect-external-monitors"
+            "root_cause": "用戶回報終端技術障礙: Use keys for mouse buttons in Linux. Alternative to AHK (AutoHotkey)?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/313926/use-keys-for-mouse-buttons-in-linux-alternative-to-ahk-autohotkey"
         },
-        "SU-1942468": {
+        "SU-106637": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why is my Windows ping command not reporting a loss of pings?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942468/why-is-my-windows-ping-command-not-reporting-a-loss-of-pings"
+            "root_cause": "用戶回報終端技術障礙: &#39;less&#39; command clearing screen upon exit - how to switch it off?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/106637/less-command-clearing-screen-upon-exit-how-to-switch-it-off"
         },
-        "SU-564229": {
+        "SU-1942443": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to sync Gmail IMAP subfolders for Outlook 2013?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/564229/how-to-sync-gmail-imap-subfolders-for-outlook-2013"
+            "root_cause": "用戶回報終端技術障礙: How does “readcd -clone” result in less error correction for an audio CD?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942443/how-does-readcd-clone-result-in-less-error-correction-for-an-audio-cd"
         }
     }
 }
