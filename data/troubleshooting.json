@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-29 14:21:57",
+    "updated": "2026-12-29 21:58:49",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1731780": {
+        "SU-1942500": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: VMware shared folder not showing on Ubuntu guest",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1731780/vmware-shared-folder-not-showing-on-ubuntu-guest"
-        },
-        "SU-1717533": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Visual Studio Code index files",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1717533/visual-studio-code-index-files"
+            "root_cause": "用戶回報終端技術障礙: Firefox Autoupdate (portable)",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942500/firefox-autoupdate-portable"
         },
         "SU-1942489": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Trying to figure out how to reduce the size of pagefile.sys on Windows",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942489/trying-to-figure-out-how-to-reduce-the-size-of-pagefile-sys-on-windows"
+            "root_cause": "用戶回報終端技術障礙: How to reduce the size of pagefile.sys on Windows?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942489/how-to-reduce-the-size-of-pagefile-sys-on-windows"
         },
-        "SU-1942450": {
+        "SU-1942478": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why am I unable to execute Vundle during a Docker build?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942450/why-am-i-unable-to-execute-vundle-during-a-docker-build"
+            "root_cause": "用戶回報終端技術障礙: Why are all binutils binaries on my setup loading the wrong version of the shared library libbfd?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942478/why-are-all-binutils-binaries-on-my-setup-loading-the-wrong-version-of-the-share"
         },
-        "SU-36488": {
+        "SU-1942490": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Is there a site that will scan my website and check it for security holes?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/36488/is-there-a-site-that-will-scan-my-website-and-check-it-for-security-holes"
+            "root_cause": "用戶回報終端技術障礙: Why is my FusionStor Inventio i7000 stuck at BMC IP screen, no keyboard/mouse power, no POST?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942490/why-is-my-fusionstor-inventio-i7000-stuck-at-bmc-ip-screen-no-keyboard-mouse-po"
+        },
+        "SU-1942468": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: Why is my Windows ping command not reporting a loss of pings?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942468/why-is-my-windows-ping-command-not-reporting-a-loss-of-pings"
         }
     }
 }
