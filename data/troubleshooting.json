@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-29 04:05:47",
+    "updated": "2026-12-29 14:21:57",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1675966": {
+        "SU-1731780": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to save a webpage as PDF exactly as it looks on web browser (no need for selectable text)",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1675966/how-to-save-a-webpage-as-pdf-exactly-as-it-looks-on-web-browser-no-need-for-sel"
+            "root_cause": "用戶回報終端技術障礙: VMware shared folder not showing on Ubuntu guest",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1731780/vmware-shared-folder-not-showing-on-ubuntu-guest"
         },
-        "SU-1940497": {
+        "SU-1717533": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Chrome DevTools &quot;Capture full size screenshot&quot; puts the sticky header in the middle of the image",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1940497/chrome-devtools-capture-full-size-screenshot-puts-the-sticky-header-in-the-mid"
+            "root_cause": "用戶回報終端技術障礙: Visual Studio Code index files",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1717533/visual-studio-code-index-files"
         },
-        "SU-313926": {
+        "SU-1942489": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Use keys for mouse buttons in Linux. Alternative to AHK (AutoHotkey)?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/313926/use-keys-for-mouse-buttons-in-linux-alternative-to-ahk-autohotkey"
+            "root_cause": "用戶回報終端技術障礙: Trying to figure out how to reduce the size of pagefile.sys on Windows",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942489/trying-to-figure-out-how-to-reduce-the-size-of-pagefile-sys-on-windows"
         },
-        "SU-106637": {
+        "SU-1942450": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: &#39;less&#39; command clearing screen upon exit - how to switch it off?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/106637/less-command-clearing-screen-upon-exit-how-to-switch-it-off"
+            "root_cause": "用戶回報終端技術障礙: Why am I unable to execute Vundle during a Docker build?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942450/why-am-i-unable-to-execute-vundle-during-a-docker-build"
         },
-        "SU-1942443": {
+        "SU-36488": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How does “readcd -clone” result in less error correction for an audio CD?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942443/how-does-readcd-clone-result-in-less-error-correction-for-an-audio-cd"
+            "root_cause": "用戶回報終端技術障礙: Is there a site that will scan my website and check it for security holes?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/36488/is-there-a-site-that-will-scan-my-website-and-check-it-for-security-holes"
         }
     }
 }
