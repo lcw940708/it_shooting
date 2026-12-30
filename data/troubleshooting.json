@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-30 11:28:38",
+    "updated": "2026-12-30 23:17:41",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1942500": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why am I getting different update messages for Firefox Portable on Windows 11?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942500/why-am-i-getting-different-update-messages-for-firefox-portable-on-windows-11"
-        },
-        "SU-1942461": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why can’t my Lenovo laptop detect external monitors?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942461/why-can-t-my-lenovo-laptop-detect-external-monitors"
-        },
         "SU-1942505": {
             "category": "IT Helpdesk / Community Super User",
             "root_cause": "用戶回報終端技術障礙: Why does my GeForce RTX 2070 GPU forget it has a fan 1?",
             "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942505/why-does-my-geforce-rtx-2070-gpu-forget-it-has-a-fan-1"
         },
-        "SU-1941697": {
+        "SU-1942521": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why does FFmpeg x264 encoder crash on an otherwise stable machine?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1941697/why-does-ffmpeg-x264-encoder-crash-on-an-otherwise-stable-machine"
+            "root_cause": "用戶回報終端技術障礙: How to access OneDrive folder from a .img file backup?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942521/how-to-access-onedrive-folder-from-a-img-file-backup"
         },
-        "SU-362664": {
+        "SU-1815951": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Can I split up PDFs based on text in specific areas?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/362664/can-i-split-up-pdfs-based-on-text-in-specific-areas"
+            "root_cause": "用戶回報終端技術障礙: is it possible to use Telegrams MTproto Proxy as a system proxy?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1815951/is-it-possible-to-use-telegrams-mtproto-proxy-as-a-system-proxy"
+        },
+        "SU-1942520": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: Wrong 4th MX record with low priority, good or bad?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942520/wrong-4th-mx-record-with-low-priority-good-or-bad"
+        },
+        "SU-1935620": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: Why is challenges.cloudflare.com consuming so much data on my system?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1935620/why-is-challenges-cloudflare-com-consuming-so-much-data-on-my-system"
         }
     }
 }
