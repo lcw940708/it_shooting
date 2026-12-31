@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-31 00:47:54",
+    "updated": "2026-12-31 08:51:44",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
+        "SU-1460051": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: Batch Printing Of PDF&#39;s with mixed paper source",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1460051/batch-printing-of-pdfs-with-mixed-paper-source"
+        },
+        "SU-519745": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: Why does Chrome sometimes download a website instead of showing it?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/519745/why-does-chrome-sometimes-download-a-website-instead-of-showing-it"
+        },
+        "SU-915232": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: How to compare two sheets in Excel and extract the differences to another, third sheet?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/915232/how-to-compare-two-sheets-in-excel-and-extract-the-differences-to-another-third"
+        },
         "SU-1942522": {
             "category": "IT Helpdesk / Community Super User",
             "root_cause": "用戶回報終端技術障礙: How can I sign in to the ElevenLabs MCP server in the GitHub Copilot desktop app? I get &quot;Redirect URIs must use https, or http on a loopback address&quot;",
             "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942522/how-can-i-sign-in-to-the-elevenlabs-mcp-server-in-the-github-copilot-desktop-app"
         },
-        "SU-1942505": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why does my GeForce RTX 2070 GPU forget it has a fan 1?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942505/why-does-my-geforce-rtx-2070-gpu-forget-it-has-a-fan-1"
-        },
-        "SU-1942521": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to access OneDrive folder from a .img file backup?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942521/how-to-access-onedrive-folder-from-a-img-file-backup"
-        },
         "SU-1815951": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: is it possible to use Telegrams MTproto Proxy as a system proxy?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1815951/is-it-possible-to-use-telegrams-mtproto-proxy-as-a-system-proxy"
-        },
-        "SU-1942520": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Wrong 4th MX record with low priority, good or bad?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942520/wrong-4th-mx-record-with-low-priority-good-or-bad"
+            "root_cause": "用戶回報終端技術障礙: Is it possible to use Telegram’s MTproto Proxy as a system proxy?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1815951/is-it-possible-to-use-telegram-s-mtproto-proxy-as-a-system-proxy"
         }
     }
 }
