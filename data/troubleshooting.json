@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-31 17:39:10",
+    "updated": "2026-12-31 23:01:08",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
+        "SU-1942535": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: Is there any way to have AV Input via Aux Input?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942535/is-there-any-way-to-have-av-input-via-aux-input"
+        },
+        "SU-1925580": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: How to check if my laptop processor is causing slow performance?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1925580/how-to-check-if-my-laptop-processor-is-causing-slow-performance"
+        },
+        "SU-160672": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: What is 7-Zip’s command-line argument to create a self extracting archive?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/160672/what-is-7-zip-s-command-line-argument-to-create-a-self-extracting-archive"
+        },
+        "SU-1942532": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: How to move files from Windows command prompt using a specific pattern?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942532/how-to-move-files-from-windows-command-prompt-using-a-specific-pattern"
+        },
         "SU-1746354": {
             "category": "IT Helpdesk / Community Super User",
             "root_cause": "用戶回報終端技術障礙: Is there any way to quickly have all open windows fit to a screen in Windows 11?",
             "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1746354/is-there-any-way-to-quickly-have-all-open-windows-fit-to-a-screen-in-windows-11"
-        },
-        "SU-1839600": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why are UPS battery backups all rated in VA instead of AH?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1839600/why-are-ups-battery-backups-all-rated-in-va-instead-of-ah"
-        },
-        "SU-1942521": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to access OneDrive folder from an “.img” file for backup?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942521/how-to-access-onedrive-folder-from-an-img-file-for-backup"
-        },
-        "SU-1942363": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why does Firefox 153.9.0esr (64-bit) crash opening on opening a tab on one AlmaLinux PC?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942363/why-does-firefox-153-9-0esr-64-bit-crash-opening-on-opening-a-tab-on-one-almal"
-        },
-        "SU-63873": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to clean a laptop screen?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/63873/how-to-clean-a-laptop-screen"
         }
     }
 }
