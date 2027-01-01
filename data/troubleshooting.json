@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2026-12-31 23:01:08",
+    "updated": "2027-01-01 04:54:24",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
+        "SU-1942540": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: How to replace starred &quot;Bookmarks Toolbar&quot; with an imported &quot;Bookmark Toolbar&quot;?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942540/how-to-replace-starred-bookmarks-toolbar-with-an-imported-bookmark-toolbar"
+        },
+        "SU-1942536": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: Why has Backblaze (bztransmit64.exe) read over 120 TB from C: in 6 days while barely uploading my external drive?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942536/why-has-backblaze-bztransmit64-exe-read-over-120-tb-from-c-in-6-days-while-ba"
+        },
+        "SU-1942539": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: How to to block YouTube videos made after a certain date with uBlock Origin?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942539/how-to-to-block-youtube-videos-made-after-a-certain-date-with-ublock-origin"
+        },
+        "SU-1942538": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: Trying to connect to WebDAV home server with proper credentials results in 401 error",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942538/trying-to-connect-to-webdav-home-server-with-proper-credentials-results-in-401-e"
+        },
         "SU-1942535": {
             "category": "IT Helpdesk / Community Super User",
             "root_cause": "用戶回報終端技術障礙: Is there any way to have AV Input via Aux Input?",
             "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942535/is-there-any-way-to-have-av-input-via-aux-input"
-        },
-        "SU-1925580": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to check if my laptop processor is causing slow performance?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1925580/how-to-check-if-my-laptop-processor-is-causing-slow-performance"
-        },
-        "SU-160672": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: What is 7-Zip’s command-line argument to create a self extracting archive?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/160672/what-is-7-zip-s-command-line-argument-to-create-a-self-extracting-archive"
-        },
-        "SU-1942532": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to move files from Windows command prompt using a specific pattern?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942532/how-to-move-files-from-windows-command-prompt-using-a-specific-pattern"
-        },
-        "SU-1746354": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Is there any way to quickly have all open windows fit to a screen in Windows 11?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1746354/is-there-any-way-to-quickly-have-all-open-windows-fit-to-a-screen-in-windows-11"
         }
     }
 }
