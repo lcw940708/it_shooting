@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2027-01-01 04:54:24",
+    "updated": "2027-01-01 14:19:22",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1942540": {
+        "SU-1940523": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to replace starred &quot;Bookmarks Toolbar&quot; with an imported &quot;Bookmark Toolbar&quot;?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942540/how-to-replace-starred-bookmarks-toolbar-with-an-imported-bookmark-toolbar"
+            "root_cause": "用戶回報終端技術障礙: Why doesn’t Firefox (portable) auto update?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1940523/why-doesn-t-firefox-portable-auto-update"
         },
-        "SU-1942536": {
+        "SU-1942500": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why has Backblaze (bztransmit64.exe) read over 120 TB from C: in 6 days while barely uploading my external drive?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942536/why-has-backblaze-bztransmit64-exe-read-over-120-tb-from-c-in-6-days-while-ba"
+            "root_cause": "用戶回報終端技術障礙: Why am I getting different update messages for Firefox Portable on Windows 11?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942500/why-am-i-getting-different-update-messages-for-firefox-portable-on-windows-11"
         },
-        "SU-1942539": {
+        "SU-1942541": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to to block YouTube videos made after a certain date with uBlock Origin?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942539/how-to-to-block-youtube-videos-made-after-a-certain-date-with-ublock-origin"
+            "root_cause": "用戶回報終端技術障礙: Is my monitor flawed in terms of BT.2020 &quot;support&quot;?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942541/is-my-monitor-flawed-in-terms-of-bt-2020-support"
         },
-        "SU-1942538": {
+        "SU-1942521": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Trying to connect to WebDAV home server with proper credentials results in 401 error",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942538/trying-to-connect-to-webdav-home-server-with-proper-credentials-results-in-401-e"
+            "root_cause": "用戶回報終端技術障礙: How to access OneDrive folder from an “.img” file for backup?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942521/how-to-access-onedrive-folder-from-an-img-file-for-backup"
         },
-        "SU-1942535": {
+        "SU-1915017": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Is there any way to have AV Input via Aux Input?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942535/is-there-any-way-to-have-av-input-via-aux-input"
+            "root_cause": "用戶回報終端技術障礙: How to delete attachments from Gmail while preserving the message: how to avoid ending up with duplicate messages?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1915017/how-to-delete-attachments-from-gmail-while-preserving-the-message-how-to-avoid"
         }
     }
 }
