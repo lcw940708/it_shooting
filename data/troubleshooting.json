@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2027-01-01 14:19:22",
+    "updated": "2027-01-01 21:54:56",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1940523": {
+        "SU-1942541": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why doesn’t Firefox (portable) auto update?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1940523/why-doesn-t-firefox-portable-auto-update"
+            "root_cause": "用戶回報終端技術障礙: Is my monitor flawed in terms of BT.2020 &quot;support&quot;?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942541/is-my-monitor-flawed-in-terms-of-bt-2020-support"
         },
         "SU-1942500": {
             "category": "IT Helpdesk / Community Super User",
             "root_cause": "用戶回報終端技術障礙: Why am I getting different update messages for Firefox Portable on Windows 11?",
             "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942500/why-am-i-getting-different-update-messages-for-firefox-portable-on-windows-11"
         },
-        "SU-1942541": {
+        "SU-1093664": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Is my monitor flawed in terms of BT.2020 &quot;support&quot;?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942541/is-my-monitor-flawed-in-terms-of-bt-2020-support"
+            "root_cause": "用戶回報終端技術障礙: What is &quot;push route&quot; used for in OpenVPN?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1093664/what-is-push-route-used-for-in-openvpn"
         },
-        "SU-1942521": {
+        "SU-348674": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to access OneDrive folder from an “.img” file for backup?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942521/how-to-access-onedrive-folder-from-an-img-file-for-backup"
+            "root_cause": "用戶回報終端技術障礙: Which character encoding is used for ALT-codes?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/348674/which-character-encoding-is-used-for-alt-codes"
         },
-        "SU-1915017": {
+        "SU-1942553": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to delete attachments from Gmail while preserving the message: how to avoid ending up with duplicate messages?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1915017/how-to-delete-attachments-from-gmail-while-preserving-the-message-how-to-avoid"
+            "root_cause": "用戶回報終端技術障礙: File sharing between Windows 10 and 11 only works one way",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942553/file-sharing-between-windows-10-and-11-only-works-one-way"
         }
     }
 }
