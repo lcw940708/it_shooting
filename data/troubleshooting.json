@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2027-01-02 11:00:25",
+    "updated": "2027-01-02 17:46:16",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
-        "SU-1942500": {
+        "SU-1942562": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why am I getting different update messages for Firefox Portable on Windows 11?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942500/why-am-i-getting-different-update-messages-for-firefox-portable-on-windows-11"
+            "root_cause": "用戶回報終端技術障礙: Why no sound from my laptop&#39;s built-in speakers, already updated with the latest drivers?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942562/why-no-sound-from-my-laptops-built-in-speakers-already-updated-with-the-latest"
         },
-        "SU-1940523": {
+        "SU-1942561": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why doesn’t Firefox (portable) auto update?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1940523/why-doesn-t-firefox-portable-auto-update"
+            "root_cause": "用戶回報終端技術障礙: Why does my monitor only use explicitly set position after `systemctl suspend` and seems to use position `0x0` by default at boot?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942561/why-does-my-monitor-only-use-explicitly-set-position-after-systemctl-suspend-a"
         },
-        "SU-1942554": {
+        "SU-1076058": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How can I find out what&#39;s making my mouse cursor lag on Windows 11?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942554/how-can-i-find-out-whats-making-my-mouse-cursor-lag-on-windows-11"
+            "root_cause": "用戶回報終端技術障礙: Is there a &quot;reverse incremental&quot; backup tool for Windows?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1076058/is-there-a-reverse-incremental-backup-tool-for-windows"
         },
-        "SU-1942438": {
+        "SU-1942559": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: How to allow KDE clipboard to store everything?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942438/how-to-allow-kde-clipboard-to-store-everything"
+            "root_cause": "用戶回報終端技術障礙: How to make my router safer? What services should I keep enabled and which are safe to disable?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942559/how-to-make-my-router-safer-what-services-should-i-keep-enabled-and-which-are-s"
         },
-        "SU-1942538": {
+        "SU-1942553": {
             "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why is it that when trying to connect to a WebDAV home server with proper credentials I get a 401 error?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942538/why-is-it-that-when-trying-to-connect-to-a-webdav-home-server-with-proper-creden"
+            "root_cause": "用戶回報終端技術障礙: Why does file sharing between Windows 10 and 11 only works one way?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942553/why-does-file-sharing-between-windows-10-and-11-only-works-one-way"
         }
     }
 }
