@@ -1,6 +1,6 @@
 {
     "status": "helpdesk_active_ready",
-    "updated": "2027-01-01 21:54:56",
+    "updated": "2027-01-02 02:21:47",
     "common_errors": {
         "Printer_Offline": {
             "category": "Hardware / Peripheral Support",
@@ -22,30 +22,30 @@
             "root_cause": "近期安裝的驅動程式衝突或硬體記憶體模組讀取異常。",
             "quick_fix": "進入安全模式解除安裝最新動態驅動程式，並執行記憶體診斷工具。"
         },
+        "SU-1942438": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: How to allow KDE clipboard to store everything?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942438/how-to-allow-kde-clipboard-to-store-everything"
+        },
+        "SU-1942538": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: Why is it that when trying to connect to a WebDAV home server with proper credentials I get a 401 error?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942538/why-is-it-that-when-trying-to-connect-to-a-webdav-home-server-with-proper-creden"
+        },
+        "SU-1942554": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: How can I find out what&#39;s making my mouse cursor lag on Windows 11?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942554/how-can-i-find-out-whats-making-my-mouse-cursor-lag-on-windows-11"
+        },
+        "SU-1942341": {
+            "category": "IT Helpdesk / Community Super User",
+            "root_cause": "用戶回報終端技術障礙: How do speaker and mic audio quality compare across USB-C, Classic Bluetooth, and Bluetooth LE Audio on Bose QuietComfort Ultra (2nd Gen) with Win 11?",
+            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942341/how-do-speaker-and-mic-audio-quality-compare-across-usb-c-classic-bluetooth-an"
+        },
         "SU-1942541": {
             "category": "IT Helpdesk / Community Super User",
             "root_cause": "用戶回報終端技術障礙: Is my monitor flawed in terms of BT.2020 &quot;support&quot;?",
             "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942541/is-my-monitor-flawed-in-terms-of-bt-2020-support"
-        },
-        "SU-1942500": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Why am I getting different update messages for Firefox Portable on Windows 11?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942500/why-am-i-getting-different-update-messages-for-firefox-portable-on-windows-11"
-        },
-        "SU-1093664": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: What is &quot;push route&quot; used for in OpenVPN?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1093664/what-is-push-route-used-for-in-openvpn"
-        },
-        "SU-348674": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: Which character encoding is used for ALT-codes?",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/348674/which-character-encoding-is-used-for-alt-codes"
-        },
-        "SU-1942553": {
-            "category": "IT Helpdesk / Community Super User",
-            "root_cause": "用戶回報終端技術障礙: File sharing between Windows 10 and 11 only works one way",
-            "quick_fix": "請參考社群技術支援指引進行排除，詳細討論請參閱: https://superuser.com/questions/1942553/file-sharing-between-windows-10-and-11-only-works-one-way"
         }
     }
 }
